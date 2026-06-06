@@ -1,0 +1,72 @@
+{
+  "degrees": {
+    "Bachelor of Architecture (B.Arch)": [
+      "Architecture"
+    ],
+    "Bachelor of Technology (B.Tech)": [
+      "Chemical Engineering",
+      "Civil Engineering",
+      "Computer Science and Engineering",
+      "Electrical Engineering",
+      "Electronics and Communication Engineering",
+      "Mechanical Engineering",
+      "Metallurgical and Materials Engineering"
+    ],
+    "Master of Technology (M.Tech)": [
+      "Renewable Energy",
+      "Chemical Engineering & Sustainability",
+      "Petrochemicals and Polymer Technology",
+      "Disaster Assessment and Mitigation",
+      "Environmental Engineering",
+      "Structural Engineering",
+      "Transportation Engineering",
+      "Water Resources Engineering",
+      "Computer Science & Information Security",
+      "Computer Science and Engineering",
+      "Power Electronics and Drives",
+      "Power Systems",
+      "Power Systems Management",
+      "Electronics & Communication Engineering",
+      "Embedded Systems",
+      "VLSI Design",
+      "Wireless and Optical Communication",
+      "Design Engineering",
+      "Industrial Engineering",
+      "Production Engineering",
+      "Thermal Engineering",
+      "Metallurgical & Materials Engineering",
+      "Steel Technology",
+      "Earthquake Engineering",
+      "Materials Science & Engineering"
+    ],
+    "Master of Planning (M.Plan)": [
+      "Urban Planning"
+    ],
+    "Master of Business Administration (MBA)": [
+      "Business Administration"
+    ],
+    "Master of Science (M.Sc)": [
+      "Applied Chemistry",
+      "Applied Mathematics",
+      "Applied Physics"
+    ],
+    "Doctor of Philosophy (Ph.D)": [
+      "Architecture",
+      "Centre for Energy and Environment",
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science and Engineering",
+      "Electrical Engineering",
+      "Electronics and Communication Engineering",
+      "Humanities and Social Sciences",
+      "Management Studies",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Metallurgical and Materials Engineering",
+      "Physics",
+      "National Centre for Disaster Mitigation and Management",
+      "Materials Research Centre"
+    ]
+  }
+}

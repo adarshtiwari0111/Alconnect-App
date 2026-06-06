@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "275254941550",
+    "project_id": "alconnect-bdc",
+    "storage_bucket": "alconnect-bdc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:275254941550:android:74b4fc8d482237d839937f",
+        "android_client_info": {
+          "package_name": "com.example.alconnect"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "275254941550-ib12ae7htsn5ktf6t0j3vc10mhlp060b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIEm9GqelBvKmLsStvlMfXNd-IyRvvxhQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "275254941550-ib12ae7htsn5ktf6t0j3vc10mhlp060b.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "275254941550-oleql6ksq8dll4869kijaftcodak0t40.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.alconnect"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:275254941550:android:8c9db71e2a78edf739937f",
+        "android_client_info": {
+          "package_name": "com.example.alconnect"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "275254941550-ib12ae7htsn5ktf6t0j3vc10mhlp060b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIEm9GqelBvKmLsStvlMfXNd-IyRvvxhQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "275254941550-ib12ae7htsn5ktf6t0j3vc10mhlp060b.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "275254941550-oleql6ksq8dll4869kijaftcodak0t40.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.alconnect"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

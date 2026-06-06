@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Match Flutter AppColors.primary (#C38A61) -->
+    <color name="ucrop_toolbar">#C38A61</color>
+    <color name="ucrop_status_bar">#986C35</color>
+</resources>

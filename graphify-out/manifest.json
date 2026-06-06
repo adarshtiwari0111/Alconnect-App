@@ -1,0 +1,1712 @@
+{
+  "C:\\dev\\Work\\Alconnect-fe\\.vscode\\launch.json": {
+    "mtime": 1772449246.4328363,
+    "ast_hash": "b1525b6914435bcc4c168f3b3912ba6e",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\.vscode\\settings.json": {
+    "mtime": 1772458450.314862,
+    "ast_hash": "91cb0ae9e0b4d9aa3e051688240b3d48",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\android\\build.gradle.kts": {
+    "mtime": 1779618127.0092435,
+    "ast_hash": "97df78dcdaad5e9fefe16f0f8b24fede",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\android\\gradlew": {
+    "mtime": 1772449319.300896,
+    "ast_hash": "7f1cd7eb3f75a1dc85cd37753972a6e2",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\android\\settings.gradle.kts": {
+    "mtime": 1779618656.6673288,
+    "ast_hash": "35e53ecefc127edbf5738b5164114456",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\android\\app\\build.gradle.kts": {
+    "mtime": 1779868191.6768968,
+    "ast_hash": "f5e47e0830fd1b9ebe1f8849c05b84cc",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\android\\app\\google-services.json": {
+    "mtime": 1772458758.605697,
+    "ast_hash": "6745fd97209cd092c6eed0b152d89fa5",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\android\\app\\src\\main\\java\\io\\flutter\\plugins\\GeneratedPluginRegistrant.java": {
+    "mtime": 1779810433.6995268,
+    "ast_hash": "3586f5e61589fd82c166e6c2fe846b8a",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\android\\app\\src\\main\\kotlin\\com\\example\\alconnect\\MainActivity.kt": {
+    "mtime": 1772458758.605697,
+    "ast_hash": "99cf2268753a97bc644bd8d714f35887",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\android\\plugin_patches\\emoji_picker_flutter\\build.gradle": {
+    "mtime": 1779618118.7849302,
+    "ast_hash": "10d5d14de712bbca91912f4b9da7055f",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\android\\plugin_patches\\shared_preferences_android\\build.gradle": {
+    "mtime": 1779618119.0437784,
+    "ast_hash": "a08f67604ae20cee58025a2f7f969a34",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\android\\plugin_patches\\video_player_android\\build.gradle.kts": {
+    "mtime": 1779618119.6521478,
+    "ast_hash": "923df542e75f2e40520e81c63d7444f0",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\assets\\data\\degree_branch.json": {
+    "mtime": 1779594078.1951275,
+    "ast_hash": "9102f22db6518dcd72b26ecb148cf728",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\assets\\loader\\caught_up.json": {
+    "mtime": 1771326815.7629344,
+    "ast_hash": "a13870db5aab6204a7f3b4aab62b86e8",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\assets\\loader\\loader.json": {
+    "mtime": 1771326815.764302,
+    "ast_hash": "0c2b668aa479882eadf547fcab69c818",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Flutter\\flutter_export_environment.sh": {
+    "mtime": 1779868522.9562652,
+    "ast_hash": "b80e37d5062668e12a8be54317b41481",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Flutter\\ephemeral\\flutter_lldb_helper.py": {
+    "mtime": 1779868522.9494412,
+    "ast_hash": "98fc75412162af387e2e3461e4e58094",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\AppDelegate.swift": {
+    "mtime": 1771326815.7736547,
+    "ast_hash": "e277c49e98c9f80e9e71c0524a5cb60f",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\GeneratedPluginRegistrant.h": {
+    "mtime": 1771357184.9088223,
+    "ast_hash": "decb9041b5e91a07e66f4664e5dac408",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\GeneratedPluginRegistrant.m": {
+    "mtime": 1779810433.7302976,
+    "ast_hash": "ca99a3aa27fb8dce294ae989bc5bd5b0",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\Runner-Bridging-Header.h": {
+    "mtime": 1771326815.7860627,
+    "ast_hash": "7ad7b5cea096132de13ba526b2b9efbe",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\SceneDelegate.swift": {
+    "mtime": 1771326975.7026339,
+    "ast_hash": "0c3e86af131f6a9e547c80b5ed058914",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Contents.json": {
+    "mtime": 1771326815.7741606,
+    "ast_hash": "31a08e429403e265cabfb31b3d65f049",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\Assets.xcassets\\LaunchBackground.imageset\\Contents.json": {
+    "mtime": 1771326815.7818756,
+    "ast_hash": "ee0c724360b283e6064afe939219c770",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\Assets.xcassets\\LaunchImage.imageset\\Contents.json": {
+    "mtime": 1771326815.783753,
+    "ast_hash": "c8291e6bfadb5fb24d7bf4e98e3fb013",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\RunnerTests\\RunnerTests.swift": {
+    "mtime": 1771326815.7860627,
+    "ast_hash": "24e5d095048eb86c30423f4e04b6e57b",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\bootstrap.dart": {
+    "mtime": 1779810424.571873,
+    "ast_hash": "3f81f731588a98dbb35d936cf5ae8dd2",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\main.dart": {
+    "mtime": 1773899068.343348,
+    "ast_hash": "2753fce9cdb0349142f8651c28dba17c",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\NavigationMenu.dart": {
+    "mtime": 1779380565.9742649,
+    "ast_hash": "efce19c746b2172c8cdd3acfdc57ef04",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\app\\app.dart": {
+    "mtime": 1779536322.2187984,
+    "ast_hash": "5d919442229ba8ab188b62793035d376",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\app\\bindings\\app_bindings.dart": {
+    "mtime": 1779773279.9123838,
+    "ast_hash": "a68688ae2e17835554beab7d7033047a",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\app\\routes\\app_pages.dart": {
+    "mtime": 1779780636.6442997,
+    "ast_hash": "ba0ec19e861b3169f48e6e90a1095231",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\app\\routes\\app_router.dart": {
+    "mtime": 1774151727.6255665,
+    "ast_hash": "40ada1216ba348d25aa3685c855fe30a",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\app\\routes\\app_routes.dart": {
+    "mtime": 1779780598.1914308,
+    "ast_hash": "b3afc0389f5136d081c94724b93ed6dd",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\app\\theme\\app_button_styles.dart": {
+    "mtime": 1779122138.4181352,
+    "ast_hash": "2373edf3f0122142ed8ef37160572a77",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\app\\theme\\app_colors.dart": {
+    "mtime": 1779467400.4503403,
+    "ast_hash": "09a042fc4be0e6bc3baa4bb7d0751ff2",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\app\\theme\\app_text_styles.dart": {
+    "mtime": 1779379008.6920226,
+    "ast_hash": "14c8096fa198f7dbc40b81bca8ba5190",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\app\\theme\\app_theme.dart": {
+    "mtime": 1779435725.0564659,
+    "ast_hash": "a511b19299f3d149163094e66d1e0b95",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\controllers\\splash_controller.dart": {
+    "mtime": 1774151727.650446,
+    "ast_hash": "a001e698621865200b75b09eeb35e42f",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\api_response.dart": {
+    "mtime": 1774151727.650446,
+    "ast_hash": "b132a4222f8517fe72747ccc93e10a30",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\constants\\api_constants.dart": {
+    "mtime": 1779810877.5661495,
+    "ast_hash": "e0c8ac64e36add1be6ffb328e9c5d6c0",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\constants\\api_pagination.dart": {
+    "mtime": 1779805686.936561,
+    "ast_hash": "f9b8ea82b5c6d64f1195330c7cb8a28b",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\constants\\app_constants.dart": {
+    "mtime": 1779536321.220209,
+    "ast_hash": "d918230c857038be271a968793d36189",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\constants\\college_domains.dart": {
+    "mtime": 1779593724.5779834,
+    "ast_hash": "c005a70660fe68dd693dc59862065b21",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\constants\\colors.dart": {
+    "mtime": 1779379001.3564312,
+    "ast_hash": "f6346a92e2ea10b609838d01ea42a15c",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\contracts\\service_contracts.dart": {
+    "mtime": 1779807889.2244887,
+    "ast_hash": "6a37ed33c734a03673631501a717739f",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\error\\api_backend_error.dart": {
+    "mtime": 1778407434.6013076,
+    "ast_hash": "7d3750eeb4ebd17c9cdf4cc6336aeef7",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\error\\exceptions.dart": {
+    "mtime": 1774151727.6695511,
+    "ast_hash": "5ba0e747b8f0d312d990585f3da90212",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\error\\failures.dart": {
+    "mtime": 1774151727.6706612,
+    "ast_hash": "1bf9e9455ca47f3c8b5a3ddde7ae9151",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\network\\api_cache_ttls.dart": {
+    "mtime": 1779805337.7238424,
+    "ast_hash": "b4cc9132308f68646417bd503e7d3c4f",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\network\\api_client.dart": {
+    "mtime": 1779807877.9902334,
+    "ast_hash": "2497f0aabec75d125116d5dfdfe39cf4",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\network\\cancellable_controller.dart": {
+    "mtime": 1779808662.1809223,
+    "ast_hash": "e64039fc5f01a735166224f6219996d4",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\services\\app_update_service.dart": {
+    "mtime": 1779810419.7173753,
+    "ast_hash": "c0ce447b1c1e5ea7e1ebafc4c36a361e",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\services\\connectivity_service.dart": {
+    "mtime": 1779526994.0673685,
+    "ast_hash": "3fcb629903b4a3ae40ac4d63eaf59897",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\services\\global_upload_service.dart": {
+    "mtime": 1779112537.8762758,
+    "ast_hash": "6a3b7584afa17188885614f5e95d7763",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\utils\\app_snackbar.dart": {
+    "mtime": 1778676464.034124,
+    "ast_hash": "9f84f450ceb95cf90ca7f6db489dc8af",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\utils\\connectivity_helper.dart": {
+    "mtime": 1779526276.4047859,
+    "ast_hash": "640dde690a759839e8b887ad253f085e",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\utils\\mnit_eligibility.dart": {
+    "mtime": 1779593724.5759861,
+    "ast_hash": "6f91e89ec5746b95891ae1f4cff57ab9",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\utils\\network_errors.dart": {
+    "mtime": 1779807866.515708,
+    "ast_hash": "493eacf21a1edd5f01b43a53b19bf7b6",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\utils\\open_user_profile.dart": {
+    "mtime": 1779521517.3799918,
+    "ast_hash": "856655d63a00e4644fab73ffae5763e2",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\utils\\perf_metrics.dart": {
+    "mtime": 1774295074.4237137,
+    "ast_hash": "74b527b323c61f0d70b057e8aaf13552",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\utils\\extensions\\context_extensions.dart": {
+    "mtime": 1774151727.6864386,
+    "ast_hash": "f69f4b4be5d8bd547a933d84df0d5f3f",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\utils\\extensions\\string_extensions.dart": {
+    "mtime": 1774151727.6874366,
+    "ast_hash": "b84ce06ec0e8a1586f4a0699d1f94d8a",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\utils\\helpers\\validators.dart": {
+    "mtime": 1774151727.6929264,
+    "ast_hash": "3b3de77fd1583d5da77c57f4bb7fd1a6",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\widgets\\app_button.dart": {
+    "mtime": 1779121982.8253806,
+    "ast_hash": "360b88777b6dcab4a94590373f4d4777",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\widgets\\app_text_field.dart": {
+    "mtime": 1774151727.6993015,
+    "ast_hash": "b194cdafb59773d20acb2643fe08272d",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\widgets\\cached_images.dart": {
+    "mtime": 1779871347.6872723,
+    "ast_hash": "d08be87c654121d85c1535ce84f3566b",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\widgets\\dot_separated_text.dart": {
+    "mtime": 1779198350.4102604,
+    "ast_hash": "58cc23bf6090f684ff8fca6a2475926f",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\widgets\\loading_overlay.dart": {
+    "mtime": 1778676464.053401,
+    "ast_hash": "c65de76b6b1c3201cdfadd5a4d372116",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\widgets\\shimmer_loading.dart": {
+    "mtime": 1779806271.0938377,
+    "ast_hash": "b2d71a31a3b5b647b811aa5f3da58106",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\core\\widgets\\skeletons\\feed_skeletons.dart": {
+    "mtime": 1779864076.8233762,
+    "ast_hash": "d28399852eb7f4e13c1f06bf34211a8c",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\data\\network_entity.dart": {
+    "mtime": 1774151727.705141,
+    "ast_hash": "20989a07b5aae0f4e943360306766113",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\data\\new_post_entity.dart": {
+    "mtime": 1774151727.7063515,
+    "ast_hash": "4e92371b9bff2bc638ce4e6ac9cd1ca9",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\data\\notification_entity.dart": {
+    "mtime": 1774151727.7063515,
+    "ast_hash": "bfaf2b5565896b18fea22d357d937c57",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\data\\post_entity.dart": {
+    "mtime": 1774151727.7063515,
+    "ast_hash": "645cc14353fdf094d558f1746adade89",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\data\\datasources\\auth_remote_data_source.dart": {
+    "mtime": 1774294002.6853266,
+    "ast_hash": "f4ce0ff3ffaea635922bc8dcdb38b9ae",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\data\\models\\user_model.dart": {
+    "mtime": 1774151727.7179377,
+    "ast_hash": "ae9b678de474256581223680e7606047",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\data\\repositories\\auth_repository_impl.dart": {
+    "mtime": 1774294068.0521545,
+    "ast_hash": "0ceb6e73b79c330c20263cd27caf87f5",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\data\\services\\AuthServices.dart": {
+    "mtime": 1779805424.7378628,
+    "ast_hash": "d023c7bbe5175e5a28aa53b0cbf676e1",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\data\\services\\email_verification_service.dart": {
+    "mtime": 1779600414.2690291,
+    "ast_hash": "45d3084aa28fd198280875cc53e2d2ef",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\data\\services\\onboarding_service.dart": {
+    "mtime": 1779805424.7378628,
+    "ast_hash": "f9d7c5f928f9282d383e658427065a48",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\domain\\onboarding_roles.dart": {
+    "mtime": 1779268190.927837,
+    "ast_hash": "42902b2613a28f26a9a662bdb632cd81",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\domain\\entities\\user.dart": {
+    "mtime": 1774151727.7330177,
+    "ast_hash": "cea890994e7e1ff1f553e6ac0dfc56b9",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\domain\\repositories\\auth_repository.dart": {
+    "mtime": 1774151727.7392366,
+    "ast_hash": "0cd28c193c7b834925612583c8cdcafc",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\domain\\usecases\\login_use_case.dart": {
+    "mtime": 1774294069.030518,
+    "ast_hash": "5d6b62122e6d43c1be04f03bba16797d",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\domain\\usecases\\logout_use_case.dart": {
+    "mtime": 1774151727.7458987,
+    "ast_hash": "673c5dbd4cdba969b37c01c83983c075",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\controllers\\auth_signup_controller.dart": {
+    "mtime": 1779548387.1530538,
+    "ast_hash": "d1cf2408d53827d3d907d0f7a1a48a00",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\controllers\\splash_controller.dart": {
+    "mtime": 1774151727.7511308,
+    "ast_hash": "5df11325394904cfdb1a3acbbbcabf40",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\pages\\login_page.dart": {
+    "mtime": 1774151727.7638254,
+    "ast_hash": "de466803cdd3a599b1823ee93b367567",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\pages\\login_screen.dart": {
+    "mtime": 1779703369.2945263,
+    "ast_hash": "a62de0ac22c672c34d566a7ddf16e3d4",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\pages\\profile_creation_screen.dart": {
+    "mtime": 1779593724.5789843,
+    "ast_hash": "bba6d41fb2e225c98a688dfe93141a4e",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\pages\\signup_screen.dart": {
+    "mtime": 1779271917.7847667,
+    "ast_hash": "e944e97565d2aa23314cb7d8ef63033e",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\pages\\splash_screen.dart": {
+    "mtime": 1779860066.0029736,
+    "ast_hash": "b2c1ce01b0a94ceb11898a934c818523",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\pages\\onboarding\\onboarding_education_screen.dart": {
+    "mtime": 1779593724.5779834,
+    "ast_hash": "5bed2f2bd858159d1cb50696fa87eb7a",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\pages\\onboarding\\onboarding_phone_screen.dart": {
+    "mtime": 1779258220.94618,
+    "ast_hash": "0a8620655d1c1a79bc15cabc6b5e62fe",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\pages\\onboarding\\onboarding_photo_screen.dart": {
+    "mtime": 1779277630.7902653,
+    "ast_hash": "82fab520bda80eb9239258b389e63136",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\pages\\onboarding\\onboarding_professional_screen.dart": {
+    "mtime": 1779593724.5759861,
+    "ast_hash": "8c50188086ef2f46200189a3cb7450c2",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\pages\\onboarding\\signup_account_screen.dart": {
+    "mtime": 1779546433.4146645,
+    "ast_hash": "1054548602c9c17bfad27a5288b2313b",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\pages\\onboarding\\signup_email_screen.dart": {
+    "mtime": 1779600491.6835797,
+    "ast_hash": "70b78d7d028360314d17b73f6652a83b",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\pages\\onboarding\\signup_otp_screen.dart": {
+    "mtime": 1779600495.8096304,
+    "ast_hash": "a84df57e90310032c4429b91c575457d",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\pages\\onboarding\\verification_document_screen.dart": {
+    "mtime": 1779548398.8719919,
+    "ast_hash": "668f08a615d47b5e83072aaa405ed537",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\pages\\profile_creation\\steps\\academic_details_step.dart": {
+    "mtime": 1779386352.9522953,
+    "ast_hash": "0c8a46dd88f0b745d4dac4fb3455b494",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\pages\\profile_creation\\steps\\basic_info_step.dart": {
+    "mtime": 1774151558.9769783,
+    "ast_hash": "f919bf2e484b7edcb8fafc8c0780e765",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\pages\\profile_creation\\steps\\professional_details_step.dart": {
+    "mtime": 1779386551.0513697,
+    "ast_hash": "72afecd63c8e18c6a9772f260e9fa9fc",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\pages\\profile_creation\\steps\\profile_setup_step.dart": {
+    "mtime": 1779386535.385756,
+    "ast_hash": "425658d4a4228eeb4094fc95a6f2e955",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\pages\\profile_creation\\steps\\skills_step.dart": {
+    "mtime": 1779386556.507807,
+    "ast_hash": "b5456d34ce3e966a51ce5513d1b76f93",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\pages\\profile_creation\\widgets\\profile_avatar_picker.dart": {
+    "mtime": 1779864952.0026965,
+    "ast_hash": "e8a4d42d80e18b7d5eba8bf4dc52c61a",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\pages\\profile_creation\\widgets\\profile_creation_ui.dart": {
+    "mtime": 1779386541.7042975,
+    "ast_hash": "855356037c59a4d12bb289460096babf",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\pages\\profile_creation\\widgets\\profile_text_field.dart": {
+    "mtime": 1779386531.8175652,
+    "ast_hash": "b092a00bbffae0eb0b55d4eb324fddc6",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\providers\\auth_provider.dart": {
+    "mtime": 1774294267.037447,
+    "ast_hash": "14496a40c9ed3b507f871f82ff5570e5",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\providers\\auth_state.dart": {
+    "mtime": 1774151727.7907271,
+    "ast_hash": "ce6dec1f21fd84f7c5dae79e908a786a",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\utils\\profile_image_crop.dart": {
+    "mtime": 1779387693.7138295,
+    "ast_hash": "04e6f070053081a2e88f07d920fbbf28",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\widgets\\auth_figma_ui.dart": {
+    "mtime": 1779548400.8839536,
+    "ast_hash": "afb71ad6df5e239c12872feb2c6306a7",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\widgets\\auth_ui.dart": {
+    "mtime": 1779536322.2187984,
+    "ast_hash": "0e1e6193bfa91f3427246c5f8e901e32",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\widgets\\get_started_background.dart": {
+    "mtime": 1779124531.703859,
+    "ast_hash": "0e889812678b7f6da44eb09f6911b3ca",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\auth\\presentation\\widgets\\login_form.dart": {
+    "mtime": 1774151727.79435,
+    "ast_hash": "f053a9b5796b837de061ec56ad416653",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\business\\data\\models\\business_model.dart": {
+    "mtime": 1779627290.2175379,
+    "ast_hash": "4a19c4eb898492592277e48c9e4e7de8",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\business\\data\\services\\BusinessServices.dart": {
+    "mtime": 1779807918.0462363,
+    "ast_hash": "57bb874f47e7148c363d224ab8e9958e",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\business\\presentation\\constants\\business_form_constants.dart": {
+    "mtime": 1779701817.6830578,
+    "ast_hash": "7df0d8cf9e8a72a6f9861239f90f18bf",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\business\\presentation\\controllers\\business_controller.dart": {
+    "mtime": 1779808052.2212558,
+    "ast_hash": "3df9ca39ff8746e950a9a0e7baccc3c2",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\business\\presentation\\pages\\business_details_screen.dart": {
+    "mtime": 1779711140.2001977,
+    "ast_hash": "5c3f22269db1566131cd37761d2b4c24",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\business\\presentation\\pages\\business_edit_screen.dart": {
+    "mtime": 1779808846.2799416,
+    "ast_hash": "18ba49fafd07f6331c89ab6e46118c67",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\business\\presentation\\pages\\business_interests_screen.dart": {
+    "mtime": 1779808846.6113977,
+    "ast_hash": "fc21e6c630fe253d3fdbcf137fc4f831",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\business\\presentation\\pages\\business_screen.dart": {
+    "mtime": 1779806441.6811156,
+    "ast_hash": "8124862f99fa45c2311128c5925a5c70",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\business\\presentation\\pages\\collaboration_requests_screen.dart": {
+    "mtime": 1779808846.2799416,
+    "ast_hash": "92e45cc7224021121f90e2b64fa8e66e",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\business\\presentation\\pages\\create_business_screen.dart": {
+    "mtime": 1779676952.2540095,
+    "ast_hash": "7d0c957bac9ec5366303078fd6c50e9f",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\business\\presentation\\widgets\\business_cover_image.dart": {
+    "mtime": 1779808770.3802433,
+    "ast_hash": "437f5efc64a50a85b55b8e760c38ed89",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\business\\presentation\\widgets\\business_feed_card.dart": {
+    "mtime": 1779808795.260555,
+    "ast_hash": "6483a78c90cc8f15f9655d92328f9aac",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\business\\presentation\\widgets\\show_business_interest_sheet.dart": {
+    "mtime": 1779683316.4635715,
+    "ast_hash": "3baf67f25d283c52a7167783cc1ed4b4",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\chat\\data\\models\\chat_model.dart": {
+    "mtime": 1774151727.8251684,
+    "ast_hash": "e47c80a43bb60b44d9430f5b5eaf304b",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\chat\\data\\models\\message_model.dart": {
+    "mtime": 1774151727.8261695,
+    "ast_hash": "1a4a3f26fcbc995fe45b27358839d1da",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\chat\\data\\services\\ChatService.dart": {
+    "mtime": 1779856083.2590737,
+    "ast_hash": "27f9e3e47526913365c05b1fc0ef1b81",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\chat\\presentation\\controllers\\chat_controller.dart": {
+    "mtime": 1779808077.6211786,
+    "ast_hash": "3b113d1adb4535df35a07039e018c6a1",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\chat\\presentation\\pages\\chat_conversation_screen.dart": {
+    "mtime": 1779856083.2590737,
+    "ast_hash": "fe78dfdd4d8cfc23d70bbc24e99a0ab4",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\chat\\presentation\\pages\\chat_screen.dart": {
+    "mtime": 1779866634.591724,
+    "ast_hash": "ff978a1a0a48c26c4e4b308be019ee13",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\chat\\presentation\\pages\\inbox_screen.dart": {
+    "mtime": 1779864952.0026965,
+    "ast_hash": "dab39adfe7090e32252a71fd22b3c59a",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\chat\\presentation\\pages\\new_message_screen.dart": {
+    "mtime": 1779864951.9091628,
+    "ast_hash": "c8d3786efb6508d8c6ce1f14b30096c2",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\chat\\presentation\\providers\\chat_screen_provider.dart": {
+    "mtime": 1779856083.2590737,
+    "ast_hash": "75619a3ea92a8f4afc9224c9593b7ffa",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\chat\\presentation\\providers\\inbox_provider.dart": {
+    "mtime": 1778676464.053401,
+    "ast_hash": "b7a68577c3c713a879b9ca50745fa4ba",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\chat\\presentation\\providers\\inbox_provider_wrapper.dart": {
+    "mtime": 1775381104.5529633,
+    "ast_hash": "23f2b8891d24f5f5fd4966f60e46b7ec",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\chat\\presentation\\providers\\new_message_provider.dart": {
+    "mtime": 1774593038.5386887,
+    "ast_hash": "5d46521b6ae08223fea0e981aee12bbd",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\chat\\presentation\\widgets\\business_interest_reply_bubble.dart": {
+    "mtime": 1779866616.3954122,
+    "ast_hash": "a2e620b411be0e15c20b19f72675c455",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\chat\\presentation\\widgets\\online_status_indicator.dart": {
+    "mtime": 1778676464.0656471,
+    "ast_hash": "c2c67201f3dfd7390977d3b632e2eb6c",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\chat\\presentation\\widgets\\typing_indicator.dart": {
+    "mtime": 1778676464.0451806,
+    "ast_hash": "79689f70436de40eeee3b203eeddcaae",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\chat\\utils\\business_interest_reply_message.dart": {
+    "mtime": 1779866602.7951565,
+    "ast_hash": "428e7729c1bc7150bc9302d75cbbefb9",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\connections\\data\\models\\connection_models.dart": {
+    "mtime": 1779521479.703327,
+    "ast_hash": "949a48218b343fb904db156ed61a573e",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\connections\\data\\services\\ConnectionServices.dart": {
+    "mtime": 1774151727.955892,
+    "ast_hash": "f4d2bafff0ad48ffda4aba22fc078b19",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\connections\\data\\services\\connection_services.dart": {
+    "mtime": 1779807900.5706916,
+    "ast_hash": "1b319c5472ecd66c7326739451e1881e",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\connections\\presentation\\controllers\\connection_controller.dart": {
+    "mtime": 1779870035.8658102,
+    "ast_hash": "e9678f2fcf65f0e3e5f54ccc98a1e24e",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\connections\\presentation\\pages\\connections_list_screen.dart": {
+    "mtime": 1779808843.169212,
+    "ast_hash": "2ac9514f6a599ad297b2e162808715b8",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\connections\\presentation\\pages\\invitation_manager_screen.dart": {
+    "mtime": 1779806379.4845972,
+    "ast_hash": "4f10a9283aec2adeb2f1a6016b1c79fb",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\connections\\presentation\\widgets\\invitations_preview_section.dart": {
+    "mtime": 1779806382.290891,
+    "ast_hash": "61a99463938ceb37413696a9ef0a02f8",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\connections\\presentation\\widgets\\invitation_list_tile.dart": {
+    "mtime": 1779808802.8132527,
+    "ast_hash": "8a294a475b4b290480570171e43ffe28",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\events\\data\\services\\event_services.dart": {
+    "mtime": 1779807922.9014366,
+    "ast_hash": "e5ba5abb56cefbd61adceb3519c7a367",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\events\\presentation\\controllers\\event_controller.dart": {
+    "mtime": 1779854531.4047718,
+    "ast_hash": "81582e8f5dc416eea2e24063284d095d",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\events\\presentation\\pages\\create_event_screen.dart": {
+    "mtime": 1779854284.1148388,
+    "ast_hash": "f02b2ea8f706f26474545d976ed97167",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\events\\presentation\\pages\\discover_events_screen.dart": {
+    "mtime": 1779806354.0345592,
+    "ast_hash": "d28beaff5d4ed2e09fb5d039905f45d1",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\events\\presentation\\pages\\event_details_screen.dart": {
+    "mtime": 1779808802.8132527,
+    "ast_hash": "cd53f1ae6f36261fef4d3ed62bea0568",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\events\\presentation\\pages\\my_events_screen.dart": {
+    "mtime": 1779780684.387843,
+    "ast_hash": "1c161eef59717ac6116cbc90a841f52c",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\events\\presentation\\widgets\\event_feed_card.dart": {
+    "mtime": 1779808779.0060298,
+    "ast_hash": "39122098a81139da5d0151125c01dce7",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\events\\presentation\\widgets\\team_request_sheet.dart": {
+    "mtime": 1779773495.2202756,
+    "ast_hash": "2c2d71c9e75183ea50df90d8642fc9b7",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\explore\\presentation\\controllers\\explore_controller.dart": {
+    "mtime": 1779808678.837652,
+    "ast_hash": "892a3ebfa3db99504e2775ea9222f05c",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\explore\\presentation\\pages\\explore_screen.dart": {
+    "mtime": 1779863157.3566837,
+    "ast_hash": "3e6e1fa7d41a023de23b625535f97363",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\explore\\presentation\\widgets\\people_feed_card.dart": {
+    "mtime": 1779863145.9114225,
+    "ast_hash": "5fb6fcb4e26ea7f7553c6caf6afddaa4",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\home\\presentation\\pages\\home_page.dart": {
+    "mtime": 1774436956.6254818,
+    "ast_hash": "7f3e05e2e4b71ecf79a0512afd69cfd9",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\jobs\\data\\models\\job_model.dart": {
+    "mtime": 1774151727.8572152,
+    "ast_hash": "3c81ce75b239e4cc060572c4c22812a7",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\jobs\\data\\services\\JobServices.dart": {
+    "mtime": 1779807925.7485783,
+    "ast_hash": "419845efd1b6b1ccb7259aed0089bc47",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\jobs\\presentation\\pages\\job_details_screen.dart": {
+    "mtime": 1779808842.8702116,
+    "ast_hash": "6d6ce7daf0c958781f585ec7bb5a83d5",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\jobs\\presentation\\pages\\job_feed_page.dart": {
+    "mtime": 1779808842.4909334,
+    "ast_hash": "6b92d86a41eda9a9c50fcec2735c38e1",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\jobs\\presentation\\pages\\post_job_page.dart": {
+    "mtime": 1779176368.1410081,
+    "ast_hash": "ede0e1747fc16d3aa305b00d7b592ada",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\jobs\\presentation\\utils\\job_document_utils.dart": {
+    "mtime": 1779178699.740399,
+    "ast_hash": "c741edc510ecba911474d994859bc7d6",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\jobs\\presentation\\widgets\\job_feed_card.dart": {
+    "mtime": 1779808793.835958,
+    "ast_hash": "3f0a4f5c6575e349fb5b44351e6d3fcc",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\jobs\\presentation\\widgets\\post_job_ui.dart": {
+    "mtime": 1779174480.7884662,
+    "ast_hash": "e13828297ea802b199934786237a347a",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\navigation\\presentation\\NavigationMenu.dart": {
+    "mtime": 1779869392.6592288,
+    "ast_hash": "e8adbbcb083cfb380ad4f9a9d341c895",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\navigation\\presentation\\controller\\navigation_controller.dart": {
+    "mtime": 1779869422.9109437,
+    "ast_hash": "344e0b9452d4f29eaa81769f8968d5b6",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\navigation\\presentation\\widgets\\app_drawer.dart": {
+    "mtime": 1779869421.3898175,
+    "ast_hash": "baed9e2a84555138060597136614fad5",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\notifications\\data\\services\\notification_api_service.dart": {
+    "mtime": 1779807902.516358,
+    "ast_hash": "688599f9def00987cd802c4bf4d37b88",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\notifications\\data\\services\\notification_feed_composer.dart": {
+    "mtime": 1779808084.8881512,
+    "ast_hash": "96180629ebf703c6a4737a68b21a73dd",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\notifications\\presentation\\controllers\\notification_controller.dart": {
+    "mtime": 1779808081.7080433,
+    "ast_hash": "8a7950334d97325aa9ecf7771d519df1",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\notifications\\presentation\\pages\\notifications_screen.dart": {
+    "mtime": 1779946795.3941147,
+    "ast_hash": "6c043d1604a21d8092a157b0cfacf084",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\notifications\\presentation\\services\\notification_event_delegate.dart": {
+    "mtime": 1779683526.1835947,
+    "ast_hash": "09b6aaf113a0eecce659d2e5c5aa0dd6",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\notifications\\presentation\\services\\notification_navigation_service.dart": {
+    "mtime": 1779683526.8793776,
+    "ast_hash": "cb20ef60be6cb76a289738c79c65bca1",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\posts\\data\\models\\post_model.dart": {
+    "mtime": 1774151727.885124,
+    "ast_hash": "22302a85f282234f277a471632b98bdd",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\posts\\data\\services\\PostServices.dart": {
+    "mtime": 1779807896.9874055,
+    "ast_hash": "62b03196fa92145e83f03bd91d5ae306",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\posts\\presentation\\controllers\\post_controller.dart": {
+    "mtime": 1779808671.133891,
+    "ast_hash": "94554520be22b94183b9e4900a45d72d",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\posts\\presentation\\pages\\dashboard_screen.dart": {
+    "mtime": 1779864102.8614395,
+    "ast_hash": "27809f08c1359c7fd4707e42c2c2e784",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\posts\\presentation\\pages\\new_post_screen.dart": {
+    "mtime": 1779123593.458608,
+    "ast_hash": "d466011a5bc4e461012996528068365d",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\posts\\presentation\\pages\\post_details_screen.dart": {
+    "mtime": 1779864527.4889994,
+    "ast_hash": "c45586d957e9c185afbe702b96c7bd9a",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\posts\\presentation\\pages\\TPostCardWidget.dart": {
+    "mtime": 1779863683.813202,
+    "ast_hash": "4abd0e732634690467bb9f83102b36fb",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\posts\\presentation\\pages\\user_posts_screen.dart": {
+    "mtime": 1779468235.7298675,
+    "ast_hash": "edabf2c538400cf2678884a1291e22d4",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\posts\\presentation\\providers\\new_post_provider.dart": {
+    "mtime": 1774553065.2970476,
+    "ast_hash": "539989a9a63e6281963f349a035cb91a",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\posts\\presentation\\providers\\post_card_provider.dart": {
+    "mtime": 1774545967.0213532,
+    "ast_hash": "56ccb9a3a71485d50d90a18677fea92f",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\posts\\presentation\\providers\\post_comment_sheet_provider.dart": {
+    "mtime": 1778385321.867333,
+    "ast_hash": "9f2c24ff8d13cecd64e811112551953a",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\posts\\presentation\\widgets\\post_card_sections.dart": {
+    "mtime": 1779864730.122353,
+    "ast_hash": "636b1c23724e305b52c2c83c13ee874b",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\posts\\presentation\\widgets\\post_comment_sheet.dart": {
+    "mtime": 1779808779.0050323,
+    "ast_hash": "3ebb72248e4fef7bd25b8b240407a016",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\posts\\presentation\\widgets\\post_reaction_picker.dart": {
+    "mtime": 1778676464.0523994,
+    "ast_hash": "9d0150b8be6972c49aa5da0506fabc10",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\profile\\presentation\\pages\\profile_screen.dart": {
+    "mtime": 1779894765.9707878,
+    "ast_hash": "47936b468f038c7656a8c5356e6c3ffe",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\profile\\presentation\\providers\\profile_provider.dart": {
+    "mtime": 1779872593.6510253,
+    "ast_hash": "382422e7e206c5e48040060c75ebf208",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\profile\\presentation\\widgets\\mobile_verification_card.dart": {
+    "mtime": 1779466677.5803163,
+    "ast_hash": "12cd2cace19442c7c9fae02e61feaa6d",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\profile\\presentation\\widgets\\profile_card.dart": {
+    "mtime": 1779864951.877843,
+    "ast_hash": "a4431d25f6268d318a2b5154bbd3b6ce",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\profile\\presentation\\widgets\\profile_ui.dart": {
+    "mtime": 1779871713.076223,
+    "ast_hash": "c953b8d071ab17ae887812aa99645bc8",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\models\\BusinessModel.dart": {
+    "mtime": 1779711149.509552,
+    "ast_hash": "45cee0c5760c5684e57a102ecf396826",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\models\\ChatModel.dart": {
+    "mtime": 1779095036.9423456,
+    "ast_hash": "22da6c6d0d72578de015b8271c3c9b1a",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\models\\JobModel.dart": {
+    "mtime": 1779189436.297044,
+    "ast_hash": "f19cdb31bdec9599d3050d8d3e88eb05",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\models\\MessageModel.dart": {
+    "mtime": 1779866631.8493528,
+    "ast_hash": "71f93d6d80bffc489202916fd6d2dbfb",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\models\\connection\\connection_models.dart": {
+    "mtime": 1779870037.63203,
+    "ast_hash": "d0c1fa763143e8ad8e3216c077cce6df",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\models\\event\\event_category_model.dart": {
+    "mtime": 1779775389.7736132,
+    "ast_hash": "6d61971d3cf59b81db5fbf9670f3c21f",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\models\\event\\event_model.dart": {
+    "mtime": 1779780601.8380198,
+    "ast_hash": "6f97ab6b1f7de2ed16c9e82fb4c01bc2",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\models\\post\\post_model.dart": {
+    "mtime": 1779530313.5518186,
+    "ast_hash": "07c40913ed0c22faeb51940d153d0b17",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\models\\post\\post_model.freezed.dart": {
+    "mtime": 1779620077.4939811,
+    "ast_hash": "28f886a3f80020ede46817d92a6b592b",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\models\\post\\post_model.g.dart": {
+    "mtime": 1779620077.5032122,
+    "ast_hash": "eb3559652df97a80e27792729740b5a9",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\models\\user\\education_model.dart": {
+    "mtime": 1775382619.1189017,
+    "ast_hash": "08106ddfe2c9ea8bbeb369c519b9d29e",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\models\\user\\experience_model.dart": {
+    "mtime": 1775382682.5839543,
+    "ast_hash": "8022189ab27f0f33240053cac0fc10e9",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\models\\user\\profile_entry_models.dart": {
+    "mtime": 1779386559.968894,
+    "ast_hash": "2763a0035cd9ccbb4691afb6a38e30d4",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\models\\user\\user_model.dart": {
+    "mtime": 1779626002.5193403,
+    "ast_hash": "7a91e82edcac72269bd957ced2843056",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\models\\user\\user_model.freezed.dart": {
+    "mtime": 1779620077.4949782,
+    "ast_hash": "9fd1c712f2636ab4d834ae30ed4f8416",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\models\\user\\user_model.g.dart": {
+    "mtime": 1779620077.5042117,
+    "ast_hash": "cebe14f04512cc9399e8ddccb92c7045",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\services\\ChatDatabase.dart": {
+    "mtime": 1779527008.7034092,
+    "ast_hash": "b5e1660473bf421790078846e1fdb4bf",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\services\\NotificationService.dart": {
+    "mtime": 1779536334.7654395,
+    "ast_hash": "179f4f29ac49bd3a0effc590b435271c",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\services\\open_chat_state.dart": {
+    "mtime": 1774671051.2749772,
+    "ast_hash": "71e201e0b77820668049c73707069748",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\services\\SocketService.dart": {
+    "mtime": 1779856083.2590737,
+    "ast_hash": "068a47fd58b275d800478d85b6b7bad0",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\services\\TokenRefreshService.dart": {
+    "mtime": 1774293640.3322606,
+    "ast_hash": "eb0e3408f0878de069160b3d864f0ffc",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\services\\TokenService.dart": {
+    "mtime": 1774593560.8882797,
+    "ast_hash": "2262f5439b09821a4d0cc072f154a1b2",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\shared\\widgets\\shared_widgets.dart": {
+    "mtime": 1779808758.5563345,
+    "ast_hash": "818d252cc9b20baf2b86af41547d8a14",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\widgets\\TContactCard.dart": {
+    "mtime": 1774151727.9714723,
+    "ast_hash": "5bc3f5661e0494b4c59e18a9e32fdd29",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\widgets\\TCurveEdge.dart": {
+    "mtime": 1774151727.9724734,
+    "ast_hash": "643d87bc18c0be2d65637284c49cc754",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\widgets\\TCurveEdgeProfile.dart": {
+    "mtime": 1774151727.9724734,
+    "ast_hash": "011b06baed1cc66eaecd63c53a03c4c4",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\widgets\\TCurveEdgeWidget.dart": {
+    "mtime": 1774151727.9734714,
+    "ast_hash": "66843ca8b8cf9fba435fbd48f3f15aaf",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\widgets\\TCustomPasswordField.dart": {
+    "mtime": 1779178316.5821886,
+    "ast_hash": "2929c66332553c923dc7a3a7bcc6a080",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\widgets\\TCustomTextField.dart": {
+    "mtime": 1779178304.0597732,
+    "ast_hash": "5dc7b53a2ed6998a60ad93bdf7e3b66f",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\widgets\\TMainBackWidget.dart": {
+    "mtime": 1779125180.3194678,
+    "ast_hash": "df021649429820cdb8d884edbc747eb1",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\widgets\\TMainButton.dart": {
+    "mtime": 1779121987.3707192,
+    "ast_hash": "53e84227b00e8474f92999110a9e7e78",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\widgets\\TOwnMessageCard.dart": {
+    "mtime": 1778676464.0716403,
+    "ast_hash": "63b9b3023d0e9ba744a4f8fbf03293d4",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\widgets\\TReplyCard.dart": {
+    "mtime": 1778676464.0401793,
+    "ast_hash": "9b0389340ce792a8608ddf63f73a3d9d",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\widgets\\t_business_card_widget.dart": {
+    "mtime": 1779808843.9811487,
+    "ast_hash": "c80d16bcc97baf3d53fd7c73be767687",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\widgets\\t_custom_app_bar.dart": {
+    "mtime": 1779864951.877843,
+    "ast_hash": "3cd9b3e0e20564cd9021caacb049faca",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\linux\\main.cc": {
+    "mtime": 1771326815.8223338,
+    "ast_hash": "539395bcd63dba20afed0838d136189f",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\linux\\my_application.cc": {
+    "mtime": 1771326815.8223338,
+    "ast_hash": "e65f25985dadeb3fd0a7dcd7afce5cbe",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\linux\\my_application.h": {
+    "mtime": 1771326815.8223338,
+    "ast_hash": "f6b37d58752c8671078b6f660e33e8c1",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\linux\\flutter\\generated_plugin_registrant.cc": {
+    "mtime": 1771357184.8998237,
+    "ast_hash": "e31f045e5ef7be5a1cca840a72cca479",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\linux\\flutter\\generated_plugin_registrant.h": {
+    "mtime": 1771357184.8958256,
+    "ast_hash": "d295462c9da9f7fef22dc86c34492318",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\linux\\runner\\main.cc": {
+    "mtime": 1771326975.7132945,
+    "ast_hash": "539395bcd63dba20afed0838d136189f",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\linux\\runner\\my_application.cc": {
+    "mtime": 1771388431.0791526,
+    "ast_hash": "17c616741ac27bae084dd7219cd2983b",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\linux\\runner\\my_application.h": {
+    "mtime": 1771326975.7132945,
+    "ast_hash": "ffa1a7c0a2ad45a2c14a921596516ff8",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\macos\\Flutter\\GeneratedPluginRegistrant.swift": {
+    "mtime": 1779810433.7373202,
+    "ast_hash": "3e01849a22476bf2fe5dd51da6957d5f",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\macos\\Flutter\\ephemeral\\flutter_export_environment.sh": {
+    "mtime": 1779868522.9625144,
+    "ast_hash": "e045af1cdbd8d873ce6a3b64e99dc0e9",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\macos\\Runner\\AppDelegate.swift": {
+    "mtime": 1771326815.8264334,
+    "ast_hash": "1813bdfcac0cbedd79c180525df0e4e4",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\macos\\Runner\\MainFlutterWindow.swift": {
+    "mtime": 1771326815.8375244,
+    "ast_hash": "93c22dae2d93f3dc1402e121901f582b",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Contents.json": {
+    "mtime": 1771326815.8264334,
+    "ast_hash": "1d48e925145d4b573a3b5d7960a1c585",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\macos\\RunnerTests\\RunnerTests.swift": {
+    "mtime": 1771326815.8394368,
+    "ast_hash": "8059f5d27a19c556eeafb49b3f9b7bdd",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\test\\widget_test.dart": {
+    "mtime": 1773900517.102945,
+    "ast_hash": "abc8dc2d4c8be63c43eff5e021d397dd",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\test\\features\\notifications\\data\\services\\notification_feed_composer_test.dart": {
+    "mtime": 1779809437.9739976,
+    "ast_hash": "f34ec4c1e7a5223e6ab79ae1555b741a",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\test\\features\\notifications\\presentation\\services\\notification_navigation_service_test.dart": {
+    "mtime": 1774292495.7409067,
+    "ast_hash": "965bc5568c6d3c048eb318af4f0a74d8",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\test\\features\\posts\\presentation\\controllers\\post_controller_test.dart": {
+    "mtime": 1779809487.211166,
+    "ast_hash": "89f6bbe04ddf07a2e3260ae719407f1f",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\tool\\patch_android_plugins.dart": {
+    "mtime": 1779618126.892524,
+    "ast_hash": "f45942cfba7f830ea917696c6f8ce251",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\tool\\patch_kotlin_plugins.dart": {
+    "mtime": 1779618065.3916335,
+    "ast_hash": "f32d5bedf28b8bff4a77bd76b8f75aac",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\web\\manifest.json": {
+    "mtime": 1779536335.679539,
+    "ast_hash": "bf50649375fda257e8faaca6b94f4d14",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\windows\\flutter\\generated_plugin_registrant.cc": {
+    "mtime": 1779526435.426103,
+    "ast_hash": "7e1f5e3d18f29cdcc7ea723a39f38ca5",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\windows\\flutter\\generated_plugin_registrant.h": {
+    "mtime": 1771388432.3438697,
+    "ast_hash": "0ea33875f9f8e118f9c2ded03e2e2835",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\windows\\runner\\flutter_window.cpp": {
+    "mtime": 1771326975.731745,
+    "ast_hash": "2f463f9b7da67a2d692a012f9ea85e0c",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\windows\\runner\\flutter_window.h": {
+    "mtime": 1771326975.7327416,
+    "ast_hash": "7defcc89d4a26d56e801241d624d48fb",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\windows\\runner\\main.cpp": {
+    "mtime": 1771388431.1063259,
+    "ast_hash": "fec2eb725c19cfd1610d32be1366d57e",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\windows\\runner\\resource.h": {
+    "mtime": 1771326975.7327416,
+    "ast_hash": "1ade5dd15e613479a15e8832ed276f2b",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\windows\\runner\\utils.cpp": {
+    "mtime": 1771326975.734846,
+    "ast_hash": "432461b09d862a2f8dadf380ff0e34e5",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\windows\\runner\\utils.h": {
+    "mtime": 1771326975.734846,
+    "ast_hash": "fd81e143f5614eb6fd75efe539002853",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\windows\\runner\\win32_window.cpp": {
+    "mtime": 1771326975.734846,
+    "ast_hash": "571eb8234dbc2661be03aa5f2a4d2fca",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\windows\\runner\\win32_window.h": {
+    "mtime": 1771326975.7358513,
+    "ast_hash": "7569387d58711ab975940f4df3b4bcda",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\analysis_options.yaml": {
+    "mtime": 1771326815.3842568,
+    "ast_hash": "9e65f4b9beebb674c0dc252f70a5c177",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\analyze_output.txt": {
+    "mtime": 1774605085.135414,
+    "ast_hash": "9de59ff7a20996646ccea27354fe49fd",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\devtools_options.yaml": {
+    "mtime": 1771326815.764302,
+    "ast_hash": "1b16e156b9f8b9f43ca52a78a6f72e80",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\output.txt": {
+    "mtime": 1774605140.1436892,
+    "ast_hash": "29d84e91ff168e253d2bd6f59371552b",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\pubspec.yaml": {
+    "mtime": 1779868191.7043312,
+    "ast_hash": "38544e1cda52b2bf9b94c3b24598104f",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\README.md": {
+    "mtime": 1774151656.1657412,
+    "ast_hash": "40a49e78c0d432b6c8d88caaed828994",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\docs\\project_structure.md": {
+    "mtime": 1774151597.301296,
+    "ast_hash": "5e271be39bd648fab8ab42cef8694496",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\Assets.xcassets\\LaunchImage.imageset\\README.md": {
+    "mtime": 1771326815.7860627,
+    "ast_hash": "f7ee1b402881509d197f34963e569927",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\lib\\features\\README.md": {
+    "mtime": 1773854255.454388,
+    "ast_hash": "c8f07507812906daa99e0d227445ab97",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\linux\\CMakeLists.txt": {
+    "mtime": 1772458758.6066952,
+    "ast_hash": "334686d4e0b4f84c84d3d4b4b9f725ae",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\linux\\flutter\\CMakeLists.txt": {
+    "mtime": 1771326815.820887,
+    "ast_hash": "2195470ce31675d31db5a37590d011f6",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\linux\\runner\\CMakeLists.txt": {
+    "mtime": 1771326975.7122872,
+    "ast_hash": "30cc1614b16214b66c014af09ba699eb",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\web\\index.html": {
+    "mtime": 1779536337.850839,
+    "ast_hash": "f2eaeb4748760e3f2b8f0943158516f6",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\windows\\CMakeLists.txt": {
+    "mtime": 1771388431.094152,
+    "ast_hash": "c6ae4855d66421dbc84e08c01d4f6d30",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\windows\\flutter\\CMakeLists.txt": {
+    "mtime": 1771326975.7286265,
+    "ast_hash": "bbf66fed5180bd9ae8198b8d7c4a0001",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\windows\\runner\\CMakeLists.txt": {
+    "mtime": 1771326975.7305012,
+    "ast_hash": "028602ab9754bffe716659ada7590d29",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\android\\app\\src\\main\\res\\mipmap-hdpi\\ic_launcher.png": {
+    "mtime": 1771326975.681759,
+    "ast_hash": "13e9c72ec37fac220397aa819fa1ef2d",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\android\\app\\src\\main\\res\\mipmap-mdpi\\ic_launcher.png": {
+    "mtime": 1771326975.6891162,
+    "ast_hash": "6270344430679711b81476e29878caa7",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\android\\app\\src\\main\\res\\mipmap-xhdpi\\ic_launcher.png": {
+    "mtime": 1771326975.6891162,
+    "ast_hash": "a0a8db5985280b3679d99a820ae2db79",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\android\\app\\src\\main\\res\\mipmap-xxhdpi\\ic_launcher.png": {
+    "mtime": 1771326975.6902294,
+    "ast_hash": "afe1b655b9f32da22f9a4301bb8e6ba8",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\android\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_launcher.png": {
+    "mtime": 1771326975.6902294,
+    "ast_hash": "57838d52c318faff743130c3fcfae0c6",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\assets\\images\\camera.png": {
+    "mtime": 1771326815.7089133,
+    "ast_hash": "87e3b612e3d4fe57a413dbfc4c05d670",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\assets\\images\\close.png": {
+    "mtime": 1771326815.7100217,
+    "ast_hash": "0139bc5bdf466894ec687696e2dc65cd",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\assets\\images\\google.png": {
+    "mtime": 1771326815.7100217,
+    "ast_hash": "7291c694f37241f21a00177ba09b80e9",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\assets\\images\\insightful.png": {
+    "mtime": 1771326815.7110288,
+    "ast_hash": "772ce5cd43d50b8d4c1bca08268639be",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\assets\\images\\linkedin.png": {
+    "mtime": 1771326815.7110288,
+    "ast_hash": "30c453b7f5fbdb09ea0cb42a5dc7a6e5",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\assets\\images\\love.png": {
+    "mtime": 1771326815.712026,
+    "ast_hash": "46d2819caa7813806ad0b06e9416cb6f",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\assets\\images\\mnit_logo.png": {
+    "mtime": 1771326815.712026,
+    "ast_hash": "a2a825289bdc5675e6f24ca5042067d1",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\assets\\images\\profile_1.jpeg": {
+    "mtime": 1779813820.3250368,
+    "ast_hash": "349da6fef08fc45999da1ef0d3a0d859",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\assets\\images\\profile_cover_default.jpg": {
+    "mtime": 1779386407.362645,
+    "ast_hash": "cf16d786c64dd0dc6c2b501ade895d34",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\assets\\images\\profile_men.png": {
+    "mtime": 1771326815.7591908,
+    "ast_hash": "3c27e1845b33eeb563d782ca8c2acb0f",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\assets\\images\\profile_women.png": {
+    "mtime": 1771326815.7591908,
+    "ast_hash": "55c5d11c6f6ca16361961ea0eeff85d5",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\assets\\images\\thumbs_up.png": {
+    "mtime": 1771326815.760494,
+    "ast_hash": "7f1b5679ab28bdd1419c9fbcdc66b8ad",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\assets\\images\\WhatsApp Image 2026-05-27 at 13.32.27.jpeg": {
+    "mtime": 1779869060.3181293,
+    "ast_hash": "1324a081b0a6c15de2727305cc94634c",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\assets\\images\\auth\\campus_footer.png": {
+    "mtime": 1779259282.1552067,
+    "ast_hash": "86fa53867b04bf5e150d18ef7706f946",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\assets\\images\\auth\\origin_bg.png": {
+    "mtime": 1779379424.6022506,
+    "ast_hash": "a546851acf351333299370a5a4b8147a",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-1024x1024@1x.png": {
+    "mtime": 1771326815.7751698,
+    "ast_hash": "c785f8932297af4acd5f5ccb7630f01c",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-20x20@1x.png": {
+    "mtime": 1771326815.7751698,
+    "ast_hash": "a2f8558fb1d42514111fbbb19fb67314",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-20x20@2x.png": {
+    "mtime": 1771326815.7751698,
+    "ast_hash": "2247a840b6ee72b8a069208af170e5b1",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-20x20@3x.png": {
+    "mtime": 1771326815.776612,
+    "ast_hash": "1b3b1538136316263c7092951e923e9d",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-29x29@1x.png": {
+    "mtime": 1771326815.7769673,
+    "ast_hash": "be8887071dd7ec39cb754d236aa9584f",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-29x29@2x.png": {
+    "mtime": 1771326815.7778752,
+    "ast_hash": "043119ef4faa026ff82bd03f241e5338",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-29x29@3x.png": {
+    "mtime": 1771326815.7783792,
+    "ast_hash": "2b1452c4c1bda6177b4fbbb832df217f",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-40x40@1x.png": {
+    "mtime": 1771326815.7783792,
+    "ast_hash": "2247a840b6ee72b8a069208af170e5b1",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-40x40@2x.png": {
+    "mtime": 1771326815.7783792,
+    "ast_hash": "8245359312aea1b0d2412f79a07b0ca5",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-40x40@3x.png": {
+    "mtime": 1771326815.7797556,
+    "ast_hash": "5b3c0902200ce596e9848f22e1f0fe0e",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-60x60@2x.png": {
+    "mtime": 1771326815.7797556,
+    "ast_hash": "5b3c0902200ce596e9848f22e1f0fe0e",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-60x60@3x.png": {
+    "mtime": 1771326815.7797556,
+    "ast_hash": "e419d22a37bc40ba185aca1acb6d4ac6",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-76x76@1x.png": {
+    "mtime": 1771326815.7808669,
+    "ast_hash": "36c0d7a7132bdde18898ffdfcfcdc4d2",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-76x76@2x.png": {
+    "mtime": 1771326815.7808669,
+    "ast_hash": "643842917530acf4c5159ae851b0baf2",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\Assets.xcassets\\AppIcon.appiconset\\Icon-App-83.5x83.5@2x.png": {
+    "mtime": 1771326815.7818756,
+    "ast_hash": "665cb5e3c5729da6d639d26eff47a503",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\Assets.xcassets\\LaunchBackground.imageset\\background.png": {
+    "mtime": 1771326815.782873,
+    "ast_hash": "ae647b2dc42f55ff6bde04b779b48897",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\Assets.xcassets\\LaunchImage.imageset\\LaunchImage.png": {
+    "mtime": 1771326815.7846224,
+    "ast_hash": "d91acfdb92cba54d3c89027c34b92980",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\Assets.xcassets\\LaunchImage.imageset\\LaunchImage@2x.png": {
+    "mtime": 1771326815.7846224,
+    "ast_hash": "765a1ddcbf15b2f55f68c4524fbfee19",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\ios\\Runner\\Assets.xcassets\\LaunchImage.imageset\\LaunchImage@3x.png": {
+    "mtime": 1771326815.7860627,
+    "ast_hash": "974ed48693e919bdd8169848e8b3f212",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_1024.png": {
+    "mtime": 1771326815.831938,
+    "ast_hash": "c9becc9105f8cabce934d20c7bfb6aac",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_128.png": {
+    "mtime": 1771326815.8337302,
+    "ast_hash": "3ded30823804caaa5ccc944067c54a36",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_16.png": {
+    "mtime": 1771326815.8337302,
+    "ast_hash": "8bf511604bc6ed0a6aeb380c5113fdcf",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_256.png": {
+    "mtime": 1771326815.8337302,
+    "ast_hash": "dfe2c93d1536ae02f085cc63faa3430e",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_32.png": {
+    "mtime": 1771326815.8348458,
+    "ast_hash": "8e0ae58e362a6636bdfccbc04da2c58c",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_512.png": {
+    "mtime": 1771326815.8348458,
+    "ast_hash": "0ad44039155424738917502c69667699",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\macos\\Runner\\Assets.xcassets\\AppIcon.appiconset\\app_icon_64.png": {
+    "mtime": 1771326815.8348458,
+    "ast_hash": "04e7b6ef05346c70b663ca1d97de3ad5",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\web\\favicon.png": {
+    "mtime": 1771326815.8412797,
+    "ast_hash": "5dcef449791fa27946b3d35ad8803796",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\web\\icons\\Icon-192.png": {
+    "mtime": 1771326815.8425417,
+    "ast_hash": "ac9a721a12bbc803b44f645561ecb1e1",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\web\\icons\\Icon-512.png": {
+    "mtime": 1771326815.8425417,
+    "ast_hash": "96e752610906ba2a93c65f8abe1645f1",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\web\\icons\\Icon-maskable-192.png": {
+    "mtime": 1771326815.843758,
+    "ast_hash": "c457ef57daa1d16f64b27b786ec2ea3c",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\web\\icons\\Icon-maskable-512.png": {
+    "mtime": 1771326815.843758,
+    "ast_hash": "301a7604d45b3e739efc881eb04896ea",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\web\\splash\\img\\dark-1x.png": {
+    "mtime": 1771326815.845059,
+    "ast_hash": "d91acfdb92cba54d3c89027c34b92980",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\web\\splash\\img\\dark-2x.png": {
+    "mtime": 1771326815.845059,
+    "ast_hash": "765a1ddcbf15b2f55f68c4524fbfee19",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\web\\splash\\img\\dark-3x.png": {
+    "mtime": 1771326815.8464143,
+    "ast_hash": "974ed48693e919bdd8169848e8b3f212",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\web\\splash\\img\\dark-4x.png": {
+    "mtime": 1771326815.8478053,
+    "ast_hash": "a05dad54a0ebf70d1fe6cf691efe6f9f",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\web\\splash\\img\\light-1x.png": {
+    "mtime": 1771326815.8478053,
+    "ast_hash": "d91acfdb92cba54d3c89027c34b92980",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\web\\splash\\img\\light-2x.png": {
+    "mtime": 1771326815.8485353,
+    "ast_hash": "765a1ddcbf15b2f55f68c4524fbfee19",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\web\\splash\\img\\light-3x.png": {
+    "mtime": 1771326815.8485353,
+    "ast_hash": "974ed48693e919bdd8169848e8b3f212",
+    "semantic_hash": ""
+  },
+  "C:\\dev\\Work\\Alconnect-fe\\web\\splash\\img\\light-4x.png": {
+    "mtime": 1771326815.8498206,
+    "ast_hash": "a05dad54a0ebf70d1fe6cf691efe6f9f",
+    "semantic_hash": ""
+  }
+}
