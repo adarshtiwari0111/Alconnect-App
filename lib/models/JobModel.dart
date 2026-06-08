@@ -91,7 +91,7 @@ class Job {
       final k = value / 1000;
       final formatted =
           k == k.roundToDouble() ? k.toInt().toString() : k.toStringAsFixed(1);
-      return '${currency}$formatted K';
+      return '$currency$formatted K';
     }
     return '$currency${value.toInt()}';
   }

@@ -138,7 +138,7 @@ class ProfileSectionHeader extends StatelessWidget {
               padding: EdgeInsets.zero,
               constraints: const BoxConstraints(minWidth: 32, minHeight: 32),
               onPressed: onEdit,
-              icon: Icon(Icons.edit_outlined,
+              icon: const Icon(Icons.edit_outlined,
                   size: 18, color: AppColors.primary),
             ),
         ],
@@ -257,31 +257,31 @@ class ProfilePageSkeleton extends StatelessWidget {
                         ),
                       ],
                     ),
-                    Padding(
-                      padding: const EdgeInsets.fromLTRB(16, 56, 16, 16),
+                    const Padding(
+                      padding: EdgeInsets.fromLTRB(16, 56, 16, 16),
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          const ShimmerBone(
+                          ShimmerBone(
                             width: 220,
                             height: 18,
                             borderRadius: 6,
                           ),
-                          const SizedBox(height: 10),
-                          const ShimmerBone(
+                          SizedBox(height: 10),
+                          ShimmerBone(
                             width: 180,
                             height: 12,
                             borderRadius: 6,
                           ),
-                          const SizedBox(height: 6),
-                          const ShimmerBone(
+                          SizedBox(height: 6),
+                          ShimmerBone(
                             width: 140,
                             height: 12,
                             borderRadius: 6,
                           ),
-                          const SizedBox(height: 14),
+                          SizedBox(height: 14),
                           Row(
-                            children: const [
+                            children: [
                               Expanded(
                                 child: ShimmerBone(
                                   height: 44,
@@ -302,10 +302,10 @@ class ProfilePageSkeleton extends StatelessWidget {
                   ],
                 ),
               ),
-              Padding(
-                padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
+              const Padding(
+                padding: EdgeInsets.fromLTRB(16, 0, 16, 12),
                 child: Row(
-                  children: const [
+                  children: [
                     Expanded(
                       child: ShimmerBone(height: 72, borderRadius: 16),
                     ),
@@ -318,9 +318,9 @@ class ProfilePageSkeleton extends StatelessWidget {
               ),
               ProfileSurfaceCard(
                 theme: theme,
-                child: Column(
+                child: const Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
-                  children: const [
+                  children: [
                     ShimmerBone(width: 120, height: 14, borderRadius: 6),
                     SizedBox(height: 12),
                     ShimmerBone(width: double.infinity, height: 12, borderRadius: 6),
@@ -333,9 +333,9 @@ class ProfilePageSkeleton extends StatelessWidget {
               ),
               ProfileSurfaceCard(
                 theme: theme,
-                child: Column(
+                child: const Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
-                  children: const [
+                  children: [
                     ShimmerBone(width: 80, height: 14, borderRadius: 6),
                     SizedBox(height: 12),
                     ShimmerBone(width: double.infinity, height: 160, borderRadius: 12),
@@ -348,9 +348,9 @@ class ProfilePageSkeleton extends StatelessWidget {
               ),
               ProfileSurfaceCard(
                 theme: theme,
-                child: Column(
+                child: const Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
-                  children: const [
+                  children: [
                     ShimmerBone(width: 150, height: 14, borderRadius: 6),
                     SizedBox(height: 12),
                     ShimmerBone(width: double.infinity, height: 10, borderRadius: 6),
@@ -687,7 +687,7 @@ class ProfileHeaderCard extends StatelessWidget {
                   const SizedBox(height: 4),
                   Row(
                     children: [
-                      Icon(Icons.link, size: 16, color: AppColors.primary),
+                      const Icon(Icons.link, size: 16, color: AppColors.primary),
                       const SizedBox(width: 4),
                       Expanded(
                         child: Text(
@@ -712,7 +712,7 @@ class ProfileHeaderCard extends StatelessWidget {
                             borderColor: AppColors.primary,
                             padding: const EdgeInsets.symmetric(vertical: 10),
                           ),
-                          icon: Icon(Icons.edit_outlined,
+                          icon: const Icon(Icons.edit_outlined,
                               size: 16, color: AppColors.primary),
                           label: const Text('Edit Profile'),
                         ),
@@ -755,7 +755,7 @@ class ProfileHeaderCard extends StatelessWidget {
                           minimumSize: const Size(48, 44),
                         ),
                         child: isDisconnectLoading
-                            ? SizedBox(
+                            ? const SizedBox(
                                 width: 16,
                                 height: 16,
                                 child: CircularProgressIndicator(
@@ -802,7 +802,7 @@ class ProfileHeaderCard extends StatelessWidget {
                           minimumSize: const Size(48, 44),
                         ),
                         child: isWithdrawLoading
-                            ? SizedBox(
+                            ? const SizedBox(
                                 width: 16,
                                 height: 16,
                                 child: CircularProgressIndicator(
@@ -942,7 +942,7 @@ class ProfileConnectionsStatCard extends StatelessWidget {
                 ),
                 const SizedBox(height: 8),
                 if (isLoading)
-                  SizedBox(
+                  const SizedBox(
                     width: 22,
                     height: 22,
                     child: CircularProgressIndicator(

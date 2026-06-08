@@ -13,6 +13,8 @@ import 'package:alconnect/models/JobModel.dart';
 
 /// Jobs feed with location/sort filters and navigation to details/posting.
 class JobFeedPage extends StatefulWidget {
+  const JobFeedPage({super.key});
+
   @override
   _JobFeedPageState createState() => _JobFeedPageState();
 }

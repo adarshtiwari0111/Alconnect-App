@@ -32,7 +32,7 @@ class InboxProvider extends ChangeNotifier {
   bool _socketInitialized = false;
   final Map<String, String?> _readUpToLastMessageByChat = <String, String?>{};
   String? _currentUserId;
-  Map<String, bool> _userOnlineStatus = {}; // Track which users are online
+  final Map<String, bool> _userOnlineStatus = {}; // Track which users are online
 
   List<ChatModel> get allChats => _allChats;
 

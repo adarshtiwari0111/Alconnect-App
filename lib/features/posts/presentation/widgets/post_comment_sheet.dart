@@ -133,7 +133,7 @@ class PostCommentSheet extends StatelessWidget {
                               focusedBorder: OutlineInputBorder(
                                 borderRadius: BorderRadius.circular(14),
                                 borderSide:
-                                BorderSide(color: AppColors.primary),
+                                const BorderSide(color: AppColors.primary),
                               ),
                             ),
                           ),
@@ -243,7 +243,7 @@ class PostCommentSheet extends StatelessWidget {
                         onTap: () => _showCommentActions(context, item),
                         borderRadius: BorderRadius.circular(16),
                         child: Padding(
-                          padding: EdgeInsets.all(2),
+                          padding: const EdgeInsets.all(2),
                           child: Icon(
                             Icons.more_horiz,
                             size: 18,

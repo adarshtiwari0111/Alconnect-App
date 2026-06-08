@@ -223,7 +223,7 @@ class AuthGradientButton extends StatelessWidget {
         child: Ink(
           decoration: BoxDecoration(
             gradient: onPressed == null
-                ? LinearGradient(
+                ? const LinearGradient(
                     colors: [
                       AppColors.grey300,
                       AppColors.grey300,
@@ -477,10 +477,10 @@ class AuthFeatureRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const Padding(
-      padding: const EdgeInsets.only(top: 20),
+      padding: EdgeInsets.only(top: 20),
       child: Row(
         mainAxisAlignment: MainAxisAlignment.center,
-        children: const [
+        children: [
           _FeatureChip(icon: Icons.people_outline, label: 'Network'),
           SizedBox(width: 10),
           _FeatureChip(icon: Icons.work_outline, label: 'Jobs'),

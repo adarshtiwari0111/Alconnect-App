@@ -7,10 +7,10 @@ class TypingIndicator extends StatefulWidget {
   final Color dotColor;
 
   const TypingIndicator({
-    Key? key,
+    super.key,
     required this.userName,
     this.dotColor = AppColors.grey,
-  }) : super(key: key);
+  });
 
   @override
   State<TypingIndicator> createState() => _TypingIndicatorState();

@@ -87,7 +87,7 @@ class ProfileProvider extends ChangeNotifier {
   List<ConnectionUserModel> _followers = [];
   ConnectionStatus _connectionStatus = ConnectionStatus.self;
   int _connectionsCount = 0;
-  int _followingCount = 0;
+  final int _followingCount = 0;
   int _followersCount = 0;
   int _likesCount = 0;
 

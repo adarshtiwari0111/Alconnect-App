@@ -207,12 +207,12 @@ class ChatList extends StatelessWidget {
   final InboxProvider? inboxProvider;
 
   const ChatList({
-    Key? key,
+    super.key,
     required this.chats,
     required this.onRefresh,
     required this.onChatOpened,
     this.inboxProvider,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {

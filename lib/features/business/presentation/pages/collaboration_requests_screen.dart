@@ -15,9 +15,9 @@ class CollaborationRequestsScreen extends StatefulWidget {
   final String businessId;
 
   const CollaborationRequestsScreen({
-    Key? key,
+    super.key,
     required this.businessId,
-  }) : super(key: key);
+  });
 
   @override
   State<CollaborationRequestsScreen> createState() =>
@@ -73,7 +73,7 @@ class _CollaborationRequestsScreenState
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(
+                const Icon(
                   Iconsax.message_question,
                   size: 60,
                   color: AppColors.grey300,
@@ -163,7 +163,7 @@ class _CollaborationRequestsScreenState
                                       ),
                                       decoration: BoxDecoration(
                                         color: _getStatusColor(request.status)
-                                            .withOpacity(0.1),
+                                            .withValues(alpha: 0.1),
                                         borderRadius: BorderRadius.circular(4),
                                       ),
                                       child: Text(

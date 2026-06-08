@@ -10,12 +10,12 @@ class ChatConversationScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: AppColors.surfaceMuted,
-      body: SafeArea(
+      body: const SafeArea(
         child: Column(
           children: [
-            const ChatHeader(),
-            const Expanded(child: ChatMessages()),
-            const ChatInputField(),
+            ChatHeader(),
+            Expanded(child: ChatMessages()),
+            ChatInputField(),
           ],
         ),
       ),
@@ -42,7 +42,7 @@ class ChatHeader extends StatelessWidget {
       child: Row(
         children: [
           IconButton(
-            icon: Icon(Icons.arrow_back, color: AppColors.white),
+            icon: const Icon(Icons.arrow_back, color: AppColors.white),
             onPressed: () {
               Navigator.pop(context);
             },
@@ -56,7 +56,7 @@ class ChatHeader extends StatelessWidget {
           Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text("Larry Machigo",
+              const Text("Larry Machigo",
                   style: TextStyle(
                       color: AppColors.white, fontWeight: FontWeight.bold)),
               Text("Online",
@@ -211,7 +211,7 @@ class ChatInputField extends StatelessWidget {
               shape: BoxShape.circle,
             ),
             child: Padding(
-              padding: EdgeInsets.all(8.0),
+              padding: const EdgeInsets.all(8.0),
               child: Icon(Icons.send, color: base),
             ),
           ),

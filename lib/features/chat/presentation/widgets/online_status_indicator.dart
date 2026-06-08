@@ -8,11 +8,11 @@ class OnlineStatusIndicator extends StatelessWidget {
   final EdgeInsetsGeometry? padding;
 
   const OnlineStatusIndicator({
-    Key? key,
+    super.key,
     required this.isOnline,
     this.size = 12.0,
     this.padding,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {

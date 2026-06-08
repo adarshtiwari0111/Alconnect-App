@@ -366,26 +366,26 @@ class AppNotificationModel {
 
   factory AppNotificationModel.fromJson(Map<String, dynamic> json) {
     // Notifications DB shape: { id, userId, type, payload: { connectionId, requesterId, title, body }, isRead, createdAt }
-    Map<String, dynamic> _mapOf(String key) => json[key] is Map<String, dynamic>
+    Map<String, dynamic> mapOf(String key) => json[key] is Map<String, dynamic>
         ? json[key] as Map<String, dynamic>
         : <String, dynamic>{};
 
-    final payload = _mapOf('payload');
+    final payload = mapOf('payload');
     final payloadData = payload['data'] is Map<String, dynamic>
       ? payload['data'] as Map<String, dynamic>
       : <String, dynamic>{};
     // Actor info may come under various keys depending on the backend
-    final actor = _mapOf('actor').isNotEmpty
-        ? _mapOf('actor')
-        : _mapOf('sender').isNotEmpty
-            ? _mapOf('sender')
-            : _mapOf('from').isNotEmpty
-                ? _mapOf('from')
-                : _mapOf('requester').isNotEmpty
-                    ? _mapOf('requester')
-                    : _mapOf('fromUser').isNotEmpty
-                        ? _mapOf('fromUser')
-                        : _mapOf('user');
+    final actor = mapOf('actor').isNotEmpty
+        ? mapOf('actor')
+        : mapOf('sender').isNotEmpty
+            ? mapOf('sender')
+            : mapOf('from').isNotEmpty
+                ? mapOf('from')
+                : mapOf('requester').isNotEmpty
+                    ? mapOf('requester')
+                    : mapOf('fromUser').isNotEmpty
+                        ? mapOf('fromUser')
+                        : mapOf('user');
 
     String readString(List<String> keys, [Map<String, dynamic>? extra]) {
       for (final key in keys) {

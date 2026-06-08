@@ -324,7 +324,7 @@ class _SignupScreenState extends State<SignupScreen> {
         AuthLabeledField(
           label: 'Gender',
           child: DropdownButtonFormField<String>(
-            value: _gender,
+            initialValue: _gender,
             hint: Text(
               'Select gender',
               style: AppTextStyles.inputHint(color: AppColors.textSecondary),

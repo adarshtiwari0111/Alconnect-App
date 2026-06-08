@@ -461,7 +461,7 @@ class _PostJobPageState extends State<PostJobPage> {
           if (_isSubmitting)
             Column(
               children: [
-                CircularProgressIndicator(color: AppColors.primary),
+                const CircularProgressIndicator(color: AppColors.primary),
                 if (_isUploadingDocument) ...[
                   const SizedBox(height: 12),
                   Text(

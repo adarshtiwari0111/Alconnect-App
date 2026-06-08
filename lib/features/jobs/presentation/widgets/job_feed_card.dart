@@ -501,7 +501,7 @@ class _ViewDetailsLink extends StatelessWidget {
                 'View Details',
                 style: AppTextStyles.link().copyWith(fontSize: 13),
               ),
-              Icon(
+              const Icon(
                 Icons.chevron_right_rounded,
                 size: 18,
                 color: AppColors.primary,

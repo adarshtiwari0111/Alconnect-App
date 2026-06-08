@@ -190,7 +190,7 @@ class _BusinessDetailsScreenState extends State<BusinessDetailsScreen> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(
+                const Icon(
                   Iconsax.warning_2,
                   size: 60,
                   color: AppColors.dangerLight,
@@ -355,7 +355,7 @@ class _BusinessDetailsScreenState extends State<BusinessDetailsScreen> {
                     // Owner info
                     Row(
                       children: [
-                        Icon(
+                        const Icon(
                           Iconsax.user,
                           size: 16,
                           color: AppColors.grey600,
@@ -500,7 +500,7 @@ class _BusinessDetailsScreenState extends State<BusinessDetailsScreen> {
                     if (business.location.isNotEmpty)
                       ListTile(
                         contentPadding: EdgeInsets.zero,
-                        leading: Icon(
+                        leading: const Icon(
                           Iconsax.location,
                           color: AppColors.grey700,
                         ),
@@ -516,7 +516,7 @@ class _BusinessDetailsScreenState extends State<BusinessDetailsScreen> {
                     if (business.website.isNotEmpty)
                       ListTile(
                         contentPadding: EdgeInsets.zero,
-                        leading: Icon(
+                        leading: const Icon(
                           Iconsax.global,
                           color: AppColors.grey700,
                         ),
@@ -534,7 +534,7 @@ class _BusinessDetailsScreenState extends State<BusinessDetailsScreen> {
                     if (business.contactEmail.isNotEmpty)
                       ListTile(
                         contentPadding: EdgeInsets.zero,
-                        leading: Icon(
+                        leading: const Icon(
                           Iconsax.message,
                           color: AppColors.grey700,
                         ),
@@ -552,7 +552,7 @@ class _BusinessDetailsScreenState extends State<BusinessDetailsScreen> {
                     if (business.contactPhone.isNotEmpty)
                       ListTile(
                         contentPadding: EdgeInsets.zero,
-                        leading: Icon(
+                        leading: const Icon(
                           Iconsax.call,
                           color: AppColors.grey700,
                         ),
@@ -711,10 +711,10 @@ class _BusinessDetailsScreenState extends State<BusinessDetailsScreen> {
                         width: double.infinity,
                         padding: const EdgeInsets.all(12),
                         decoration: BoxDecoration(
-                          color: AppColors.info.withOpacity(0.1),
+                          color: AppColors.info.withValues(alpha: 0.1),
                           borderRadius: BorderRadius.circular(8),
                           border: Border.all(
-                            color: AppColors.info.withOpacity(0.3),
+                            color: AppColors.info.withValues(alpha: 0.3),
                           ),
                         ),
                         child: Row(

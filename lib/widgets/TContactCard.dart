@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import '../models/ChatModel.dart';
 
 class TContactCard extends StatelessWidget {
-  const TContactCard(this.contact);
+  const TContactCard(this.contact, {super.key});
   final ChatModel contact;
   @override
   Widget build(BuildContext context) {

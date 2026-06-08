@@ -220,7 +220,7 @@ class _BusinessFeedCardState extends State<BusinessFeedCard> {
             child: Row(
               mainAxisSize: MainAxisSize.min,
               children: [
-                Icon(Icons.store_rounded, size: 10, color: AppColors.primary),
+                const Icon(Icons.store_rounded, size: 10, color: AppColors.primary),
                 const SizedBox(width: 3),
                 Text(
                   'Yours',
@@ -384,7 +384,7 @@ class _BusinessFeedCardState extends State<BusinessFeedCard> {
                   ),
                   if (business.isVerifiedAlumni) ...[
                     const SizedBox(width: 6),
-                    Icon(Icons.verified, size: 16, color: AppColors.success),
+                    const Icon(Icons.verified, size: 16, color: AppColors.success),
                     const SizedBox(width: 4),
                     Text(
                       'Verified Alumni',

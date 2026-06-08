@@ -41,9 +41,7 @@ class MessageModel {
     var createdAtValue = json['createdAt'];
     if (createdAtValue is DateTime) {
       createdAtValue = createdAtValue.toIso8601String();
-    } else if (createdAtValue == null) {
-      createdAtValue = DateTime.now().toIso8601String();
-    }
+    } else createdAtValue ??= DateTime.now().toIso8601String();
 
     var seenAtValue = json['seenAt'];
     if (seenAtValue is DateTime) {

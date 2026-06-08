@@ -3,7 +3,7 @@ import 'package:alconnect/app/theme/app_text_styles.dart';
 import 'package:flutter/material.dart';
 
 class OwnMessageCard extends StatelessWidget {
-  const OwnMessageCard(this.message, this.time, {this.isSeen = false});
+  const OwnMessageCard(this.message, this.time, {super.key, this.isSeen = false});
   final String message;
   final String time;
   final bool isSeen;

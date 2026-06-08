@@ -207,7 +207,7 @@ class _Avatar extends StatelessWidget {
       child: photoUrl.isEmpty
           ? Text(
               name.isNotEmpty ? name[0].toUpperCase() : 'U',
-              style: TextStyle(
+              style: const TextStyle(
                 fontSize: 18,
                 fontWeight: FontWeight.w700,
                 color: AppColors.primary,

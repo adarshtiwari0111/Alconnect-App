@@ -1,4 +1,5 @@
 /// Domain model for a business profile and its metadata.
+library;
 import 'package:alconnect/features/business/presentation/constants/business_form_constants.dart';
 
 class BusinessModel {

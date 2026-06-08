@@ -125,7 +125,7 @@ class _BusinessInterestSheetState extends State<_BusinessInterestSheet> {
                     ),
                     child: Row(
                       children: [
-                        Icon(Icons.check_circle_outline,
+                        const Icon(Icons.check_circle_outline,
                             color: AppColors.successText),
                         const SizedBox(width: 10),
                         Expanded(

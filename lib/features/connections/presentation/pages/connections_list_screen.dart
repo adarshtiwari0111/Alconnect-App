@@ -107,7 +107,7 @@ class _ConnectionsListScreenState extends State<ConnectionsListScreen> {
                 ),
                 focusedBorder: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(12),
-                  borderSide: BorderSide(color: AppColors.primary),
+                  borderSide: const BorderSide(color: AppColors.primary),
                 ),
               ),
             ),
@@ -201,7 +201,7 @@ class _ConnectionListTile extends StatelessWidget {
                         user.name.isNotEmpty
                             ? user.name[0].toUpperCase()
                             : 'U',
-                        style: TextStyle(
+                        style: const TextStyle(
                           fontWeight: FontWeight.w700,
                           color: AppColors.primary,
                         ),

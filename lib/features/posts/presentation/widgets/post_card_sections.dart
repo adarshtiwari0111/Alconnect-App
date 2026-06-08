@@ -264,17 +264,17 @@ class PostCardStatsSection extends StatelessWidget {
       padding: const EdgeInsets.fromLTRB(14, 0, 14, 10),
       child: Row(
         children: [
-          _ReactBadge(bgColor: AppColors.reactionLike, image: 'thumbs_up.png'),
+          const _ReactBadge(bgColor: AppColors.reactionLike, image: 'thumbs_up.png'),
           Transform.translate(
             offset: const Offset(-8, 0),
-            child: _ReactBadge(
+            child: const _ReactBadge(
               bgColor: AppColors.reactionLove,
               image: 'love.png',
             ),
           ),
           Transform.translate(
             offset: const Offset(-16, 0),
-            child: _ReactBadge(
+            child: const _ReactBadge(
               bgColor: AppColors.reactionAmber,
               image: 'insightful.png',
             ),

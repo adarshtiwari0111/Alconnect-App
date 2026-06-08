@@ -234,7 +234,7 @@ class _VerificationDocumentScreenState
                         )
                       : Row(
                           children: [
-                            Icon(Icons.check_circle_outline,
+                            const Icon(Icons.check_circle_outline,
                                 color: AppColors.primary, size: 22),
                             const SizedBox(width: 10),
                             Expanded(

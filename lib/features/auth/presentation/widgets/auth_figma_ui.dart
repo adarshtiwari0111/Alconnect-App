@@ -467,10 +467,10 @@ class AuthFigmaCardScaffold extends StatelessWidget {
           spreadRadius: 1,
           offset: const Offset(0, 10),
         ),
-        BoxShadow(
+        const BoxShadow(
           color: AppColors.black12,
           blurRadius: 14,
-          offset: const Offset(0, 4),
+          offset: Offset(0, 4),
         ),
       ];
 
@@ -554,8 +554,8 @@ class AuthTopBar extends StatelessWidget {
               child: InkWell(
                 onTap: onBack ?? () => Navigator.maybePop(context),
                 customBorder: const CircleBorder(),
-                child: Padding(
-                  padding: const EdgeInsets.all(10),
+                child: const Padding(
+                  padding: EdgeInsets.all(10),
                   child: Icon(
                     Icons.arrow_back,
                     size: 20,
@@ -953,7 +953,7 @@ class AuthLoadingOverlay extends StatelessWidget {
     if (!visible) return const SizedBox.shrink();
     return Container(
       color: AppColors.textPrimary.withValues(alpha: 0.35),
-      child: Center(
+      child: const Center(
         child: CircularProgressIndicator(color: AppColors.primary),
       ),
     );

@@ -134,7 +134,7 @@ class _EventDetailsScreenState extends State<EventDetailsScreen> {
                         padding: const EdgeInsets.all(12),
                         margin: const EdgeInsets.only(bottom: 16),
                         decoration: BoxDecoration(
-                          color: Colors.orange.withOpacity(0.1),
+                          color: Colors.orange.withValues(alpha: 0.1),
                           borderRadius: BorderRadius.circular(10),
                           border: Border.all(color: Colors.orange),
                         ),
@@ -202,7 +202,7 @@ class _EventDetailsScreenState extends State<EventDetailsScreen> {
                     // Organizers
                     if (event.organizers.isNotEmpty) ...[
                       _sectionTitle('Organizers'),
-                      ...event.organizers.map(_personRow).toList(),
+                      ...event.organizers.map(_personRow),
                       const SizedBox(height: 16),
                     ],
 
@@ -210,7 +210,7 @@ class _EventDetailsScreenState extends State<EventDetailsScreen> {
                     if (event.speakers.isNotEmpty) ...[
                       _sectionTitle('Speakers'),
                       ...event.speakers.map((s) => _speakerRow(s))
-                          .toList(),
+                          ,
                       const SizedBox(height: 16),
                     ],
 
@@ -345,7 +345,7 @@ class _EventDetailsScreenState extends State<EventDetailsScreen> {
                     ),
                     style: OutlinedButton.styleFrom(
                       foregroundColor: AppColors.primary,
-                      side: BorderSide(color: AppColors.primary),
+                      side: const BorderSide(color: AppColors.primary),
                       shape: const StadiumBorder(),
                     ),
                     icon: const Icon(Iconsax.people, size: 16),
@@ -389,7 +389,7 @@ class _EventDetailsScreenState extends State<EventDetailsScreen> {
                     onPressed: () {},
                     style: OutlinedButton.styleFrom(
                       foregroundColor: AppColors.primary,
-                      side: BorderSide(color: AppColors.primary),
+                      side: const BorderSide(color: AppColors.primary),
                       shape: const StadiumBorder(),
                     ),
                     icon: const Icon(Iconsax.people, size: 16),
@@ -408,13 +408,13 @@ class _EventDetailsScreenState extends State<EventDetailsScreen> {
   Widget _bannerFallback(EventModel event) {
     final cat = event.primaryCategory;
     return Container(
-      color: cat?.flutterColor.withOpacity(0.2) ??
+      color: cat?.flutterColor.withValues(alpha: 0.2) ??
           AppColors.primarySurface,
       child: Center(
         child: Icon(cat?.iconData ?? Icons.event_rounded,
             size: 64,
-            color: cat?.flutterColor.withOpacity(0.4) ??
-                AppColors.primary.withOpacity(0.3)),
+            color: cat?.flutterColor.withValues(alpha: 0.4) ??
+                AppColors.primary.withValues(alpha: 0.3)),
       ),
     );
   }

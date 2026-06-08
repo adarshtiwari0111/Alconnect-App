@@ -143,7 +143,7 @@ class JobDetailsPage extends StatelessWidget {
                                   job.company.isNotEmpty
                                       ? job.company[0].toUpperCase()
                                       : '?',
-                                  style: TextStyle(
+                                  style: const TextStyle(
                                     fontSize: 22,
                                     color: AppColors.primary,
                                   ),
@@ -195,7 +195,7 @@ class JobDetailsPage extends StatelessWidget {
                       const SizedBox(height: 16),
                       Row(
                         children: [
-                          Icon(Icons.payments_outlined,
+                          const Icon(Icons.payments_outlined,
                               size: 20, color: AppColors.primary),
                           const SizedBox(width: 8),
                           Expanded(

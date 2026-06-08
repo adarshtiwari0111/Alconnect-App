@@ -185,7 +185,7 @@ class ChatModel {
     }
 
     // Build otherUser map from 'otherUser' field OR from members[] excluding self
-    Map<String, dynamic> _resolveOtherUser() {
+    Map<String, dynamic> resolveOtherUser() {
       if (json['otherUser'] is Map) return Map<String, dynamic>.from(json['otherUser'] as Map);
       // Derive from members[] — pick the member that isn't the current user
       for (final m in rawMembers) {
@@ -214,7 +214,7 @@ class ChatModel {
         orElse: () => '',
       );
 
-      final otherUser = _resolveOtherUser();
+      final otherUser = resolveOtherUser();
 
       final chat = ChatModel(
         id: (json['_id'] ?? json['id'] ?? '').toString(),

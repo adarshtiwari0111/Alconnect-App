@@ -9,8 +9,8 @@ class PostServices implements IPostService {
   final ApiService apiService;
 
   PostServices({
-    required ApiService apiService,
-  }) : apiService = apiService;
+    required this.apiService,
+  });
 
   @override
   Future<dio.Response<dynamic>> getPosts(int page, int limit, String? userID,

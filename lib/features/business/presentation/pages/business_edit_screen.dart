@@ -168,7 +168,7 @@ class _BusinessEditScreenState extends State<BusinessEditScreen> {
                       ),
                     ),
                     trailing: isSelected
-                        ? Icon(Icons.check_circle_rounded,
+                        ? const Icon(Icons.check_circle_rounded,
                             color: AppColors.primary, size: 20)
                         : null,
                     onTap: () {

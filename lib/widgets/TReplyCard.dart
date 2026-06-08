@@ -3,7 +3,7 @@ import 'package:alconnect/app/theme/app_text_styles.dart';
 import 'package:flutter/material.dart';
 
 class ReplyCard extends StatelessWidget {
-  const ReplyCard(this.message, this.time);
+  const ReplyCard(this.message, this.time, {super.key});
   final String message;
   final String time;
 

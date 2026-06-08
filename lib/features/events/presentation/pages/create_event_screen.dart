@@ -192,7 +192,7 @@ class _CreateEventScreenState extends State<CreateEventScreen> {
       lastDate: DateTime.now().add(const Duration(days: 365 * 2)),
       builder: (c, child) => Theme(
         data: Theme.of(c).copyWith(
-          colorScheme: ColorScheme.light(primary: AppColors.primary),
+          colorScheme: const ColorScheme.light(primary: AppColors.primary),
         ),
         child: child!,
       ),
@@ -204,7 +204,7 @@ class _CreateEventScreenState extends State<CreateEventScreen> {
         initialTime: TimeOfDay.now(),
         builder: (c, child) => Theme(
           data: Theme.of(c).copyWith(
-            colorScheme: ColorScheme.light(primary: AppColors.primary),
+            colorScheme: const ColorScheme.light(primary: AppColors.primary),
           ),
           child: child!,
         ),
@@ -438,10 +438,10 @@ class _CreateEventScreenState extends State<CreateEventScreen> {
                             color: AppColors.textSecondary)),
                     ],
                   )
-                : Align(
+                : const Align(
                     alignment: Alignment.topRight,
                     child: Padding(
-                      padding: const EdgeInsets.all(8),
+                      padding: EdgeInsets.all(8),
                       child: CircleAvatar(
                         radius: 14,
                         backgroundColor: Colors.black54,
@@ -574,7 +574,7 @@ class _CreateEventScreenState extends State<CreateEventScreen> {
               padding: const EdgeInsets.symmetric(vertical: 16),
               child: Row(
                 children: [
-                  SizedBox(
+                  const SizedBox(
                     width: 18,
                     height: 18,
                     child: CircularProgressIndicator(
@@ -1122,7 +1122,7 @@ class _CreateEventScreenState extends State<CreateEventScreen> {
                   ],
                   if (isVerified) ...[
                     const SizedBox(width: 4),
-                    Icon(Icons.verified_rounded,
+                    const Icon(Icons.verified_rounded,
                         size: 13, color: AppColors.success),
                   ],
                 ]),
@@ -1292,7 +1292,7 @@ class _CreateEventScreenState extends State<CreateEventScreen> {
                     child: LinearProgressIndicator(
                       value: _step / 3,
                       backgroundColor: AppColors.border,
-                      valueColor: AlwaysStoppedAnimation(AppColors.primary),
+                      valueColor: const AlwaysStoppedAnimation(AppColors.primary),
                       minHeight: 4,
                     ),
                   ),

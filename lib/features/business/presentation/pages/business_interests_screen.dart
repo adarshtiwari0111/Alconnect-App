@@ -101,7 +101,7 @@ class _BusinessInterestsScreenState extends State<BusinessInterestsScreen> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(
+                const Icon(
                   Iconsax.heart,
                   size: 60,
                   color: AppColors.grey300,

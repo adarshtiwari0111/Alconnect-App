@@ -9,7 +9,7 @@ import 'package:alconnect/core/contracts/service_contracts.dart';
 
 class InboxProviderWrapper extends StatelessWidget {
   final Widget child;
-  const InboxProviderWrapper({required this.child, Key? key}) : super(key: key);
+  const InboxProviderWrapper({required this.child, super.key});
 
   @override
   Widget build(BuildContext context) {

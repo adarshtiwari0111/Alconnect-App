@@ -72,7 +72,7 @@ class EventFeedCard extends StatelessWidget {
                         end: Alignment.bottomCenter,
                         colors: [
                           Colors.transparent,
-                          Colors.black.withOpacity(0.6),
+                          Colors.black.withValues(alpha: 0.6),
                         ],
                       ),
                     ),
@@ -132,7 +132,7 @@ class EventFeedCard extends StatelessWidget {
                     bottom: 10, left: 10,
                     child: Row(
                       children: [
-                        Icon(Icons.emoji_events_rounded,
+                        const Icon(Icons.emoji_events_rounded,
                             color: Colors.amber, size: 16),
                         const SizedBox(width: 4),
                         Text('₹${event.prizePool} Prize Pool',
@@ -159,7 +159,7 @@ class EventFeedCard extends StatelessWidget {
                       child: Row(
                         mainAxisSize: MainAxisSize.min,
                         children: [
-                          Icon(Icons.star_rounded,
+                          const Icon(Icons.star_rounded,
                               size: 10, color: AppColors.primary),
                           const SizedBox(width: 3),
                           Text('Your Event',
@@ -198,7 +198,7 @@ class EventFeedCard extends StatelessWidget {
                           padding: const EdgeInsets.symmetric(
                               horizontal: 8, vertical: 3),
                           decoration: BoxDecoration(
-                            color: Colors.orange.withOpacity(0.15),
+                            color: Colors.orange.withValues(alpha: 0.15),
                             borderRadius: BorderRadius.circular(20),
                           ),
                           child: Text('Pending',
@@ -216,7 +216,7 @@ class EventFeedCard extends StatelessWidget {
                             minHeight: 32,
                           ),
                           onPressed: onEdit,
-                          icon: Icon(
+                          icon: const Icon(
                             Icons.edit_outlined,
                             size: 18,
                             color: AppColors.primary,
@@ -241,7 +241,7 @@ class EventFeedCard extends StatelessWidget {
                   // Date + Location row
                   Row(
                     children: [
-                      Icon(Iconsax.calendar,
+                      const Icon(Iconsax.calendar,
                           size: 14, color: AppColors.primary),
                       const SizedBox(width: 4),
                       Text(
@@ -385,14 +385,14 @@ class EventFeedCard extends StatelessWidget {
     return Container(
       height: 160,
       width: double.infinity,
-      color: cat?.flutterColor.withOpacity(0.15) ??
+      color: cat?.flutterColor.withValues(alpha: 0.15) ??
           AppColors.primarySurface,
       child: Center(
         child: Icon(
           cat?.iconData ?? Icons.event_rounded,
           size: 48,
-          color: cat?.flutterColor.withOpacity(0.5) ??
-              AppColors.primary.withOpacity(0.3),
+          color: cat?.flutterColor.withValues(alpha: 0.5) ??
+              AppColors.primary.withValues(alpha: 0.3),
         ),
       ),
     );

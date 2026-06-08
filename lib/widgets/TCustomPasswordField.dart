@@ -6,7 +6,7 @@ import 'package:get/get.dart';
 
 /// Reusable password field with visibility toggle and match-state support.
 class TCustomPasswordField extends StatefulWidget {
-  TCustomPasswordField({
+  const TCustomPasswordField({
     super.key,
     this.icon,
     this.label = 'Email',

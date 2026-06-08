@@ -23,7 +23,7 @@ import '../core/contracts/service_contracts.dart';
 /// Register as a dependency via [AppBindings] and call [initialize] once
 /// from [AppBindings.dependencies] (or lazily on first use).
 class NotificationService with WidgetsBindingObserver implements INotificationService {
-  static final AndroidNotificationChannel _channel =
+  static const AndroidNotificationChannel _channel =
       AndroidNotificationChannel(
     'alconnect_notifications',
     '${AppConstants.appName} Notifications',

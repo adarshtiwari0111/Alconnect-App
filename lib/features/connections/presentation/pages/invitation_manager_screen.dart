@@ -112,7 +112,7 @@ class _ReceivedRequestsTab extends StatelessWidget {
       }
 
       if (requests.isEmpty) {
-        return _EmptyInvitations(
+        return const _EmptyInvitations(
           message: 'No invitations right now',
           subtitle: 'When someone invites you to connect, it will show up here.',
         );
@@ -166,7 +166,7 @@ class _SentRequestsTab extends StatelessWidget {
       }
 
       if (requests.isEmpty) {
-        return _EmptyInvitations(
+        return const _EmptyInvitations(
           message: 'No sent invitations',
           subtitle: 'Connection requests you send will appear here.',
         );

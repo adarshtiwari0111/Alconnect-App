@@ -5,7 +5,6 @@ import 'package:alconnect/features/posts/data/services/PostServices.dart';
 import 'package:alconnect/features/posts/presentation/controllers/post_controller.dart';
 import 'package:alconnect/models/user/user_model.dart';
 import 'package:dio/dio.dart';
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:image_picker/image_picker.dart';

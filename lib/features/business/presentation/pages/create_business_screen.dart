@@ -372,7 +372,7 @@ class _CreateBusinessScreenState extends State<CreateBusinessScreen> {
                           )
                         : null,
                     trailing: isSelected
-                        ? Icon(Icons.check_circle_rounded,
+                        ? const Icon(Icons.check_circle_rounded,
                             color: AppColors.primary, size: 20)
                         : null,
                     onTap: () {
@@ -581,7 +581,7 @@ class _CreateBusinessScreenState extends State<CreateBusinessScreen> {
               ? Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Icon(Iconsax.building_4, size: 28, color: AppColors.primary),
+                    const Icon(Iconsax.building_4, size: 28, color: AppColors.primary),
                     const SizedBox(height: 4),
                     Text(
                       'Logo',
@@ -821,7 +821,7 @@ class _CreateBusinessScreenState extends State<CreateBusinessScreen> {
           ),
           child: Row(
             children: [
-              Icon(Icons.lightbulb_outline_rounded,
+              const Icon(Icons.lightbulb_outline_rounded,
                   color: AppColors.primary, size: 18),
               const SizedBox(width: 8),
               Expanded(
@@ -942,7 +942,7 @@ class _CreateBusinessScreenState extends State<CreateBusinessScreen> {
             children: [
               Row(
                 children: [
-                  Icon(Icons.preview_rounded,
+                  const Icon(Icons.preview_rounded,
                       color: AppColors.primary, size: 16),
                   const SizedBox(width: 6),
                   Text(
@@ -1174,7 +1174,7 @@ class _CreateBusinessScreenState extends State<CreateBusinessScreen> {
         elevation: 0,
         surfaceTintColor: Colors.transparent,
         leading: IconButton(
-          icon: Icon(Icons.arrow_back_ios_new_rounded,
+          icon: const Icon(Icons.arrow_back_ios_new_rounded,
               color: AppColors.primary, size: 20),
           onPressed: () {
             if (_step > 1) {

@@ -20,10 +20,10 @@ class ChatScreen extends StatefulWidget {
   final String? initialMessage;
 
   const ChatScreen({
-    Key? key,
+    super.key,
     required this.chat,
     this.initialMessage,
-  }) : super(key: key);
+  });
 
   @override
   State<ChatScreen> createState() => _ChatScreenState();
