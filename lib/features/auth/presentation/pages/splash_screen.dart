@@ -49,8 +49,14 @@ class _SplashScreenState extends State<SplashScreen>
   }
 
   Future<void> _initializeApp() async {
-    await Future<void>.delayed(const Duration(milliseconds: 3000));
-    if (!mounted) return;
+  await Future<void>.delayed(const Duration(milliseconds: 3000));
+  // 'mounted' is provided by Flutter's State class and is true
+  // while this State object is attached to the widget tree.
+  // Because this method is async and contains awaits, it may resume
+  // after the widget has been removed (dispose called). Checking
+  // `mounted` prevents using `context`, calling `setState`, or
+  // navigating when the State has already been disposed.
+  if (!mounted) return;
 
     final updateService = AppUpdateService(apiService: Get.find<ApiService>());
     final updateRequirement = await updateService.checkForRequiredUpdate();
